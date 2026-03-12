@@ -2,7 +2,7 @@
 #include <iostream>
 using namespace std;
 
-void welcomePrinter() {
+void welcomePrinter() { 
     cout << "          _____                    _____                    _____                    _____          " << endl;
     cout << "         /\\    \\                  /\\    \\                  /\\    \\                  /\\    \\         " << endl;
     cout << "        /::\\    \\                /::\\____\\                /::\\    \\                /::\\    \\        " << endl;
