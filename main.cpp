@@ -1,12 +1,16 @@
 /*
-code to run main.cpp
-g++ -o main main.cpp && ./main
+
+ ---------- code to run program ----------
+g++ main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp -o main && ./main  
+ -----------------------------------------   
+
 prof said need to use:
 classes
 files 
 array 
 vector 
 pointer
+
 */
 
 #include <iostream>
@@ -14,14 +18,9 @@ pointer
 using namespace std;
 
 int main () {
-    //tadii was here 
+
+    bmccLogo();
     welcomePrinter();
     return 0;
-    cout << "bleh";
+
 }
-//something new
-
-//gitpushtest33
-
-
-//someShit
