@@ -1,6 +1,7 @@
 /*
 code to run main.cpp
 g++ -o main main.cpp && ./main
+g++ main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp -o main && ./main                                                                 
 prof said need to use:
 classes
 files 
@@ -20,8 +21,4 @@ int main () {
     cout << "bleh";
 }
 //something new
-
-//gitpushtest33
-
-
-//someShit
+// functuon here for me to call ai

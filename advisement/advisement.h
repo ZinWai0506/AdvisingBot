@@ -1,4 +1,6 @@
-#pragma once;
+#pragma once
+using namespace std;
+
 class advisement{
 private:
     string ClassQst;
@@ -8,6 +10,5 @@ public:
     void advisementOPT();
     void PrintMajors();
     void PrintYearPlan();
-    void 
 
 };
