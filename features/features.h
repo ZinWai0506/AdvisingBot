@@ -1,33 +1,36 @@
 #pragma once
-
+#include <iostream>
+using namespace std;
 
 class features{
     public:
     
 
-
-    void mainChoice(){                        //checks what option does user choose
+    /*
+    void mainChoice(){  //CAN BE USEFUL IN MAIN                      //checks what option does user choose
         enum menuChoice{CLUB, FINAID, LOCATION, TRANSFER};   
-        case(menuChoice){
+        menuChoice userChoice;
+
+        switch(userChoice){
             case 0:
             clubInfo();
-            return 0;
+            break;
 
             case 1:
             finAid();
-            return 0;
+            break;
 
             case 2:
             location();
-            return 0;
+            break;
 
-            case 3;
+            case 3:
             transfer();
-            return 0;
+            break;
 
             default:
             cout<<"Error features menuChoice";
-            return 0;
+            break;
         }
 
     }
@@ -38,24 +41,55 @@ class features{
 
 
     }
+    */
+
+    
+    
+    void clubInfo(){    //Can be used in reading from user output
+        cout<< "What would you like to know more about clubs?"<<endl;
+        ClubMenu();
+    }
+    void finAid(){      //Can be used in reading from user output
+        cout<< "What would you like to know more about financial aids"<<endl;
+        FinaidMenu();
+    }
+    void location(){    //Can be used in reading from user output
+        cout<< "What location are you looking for?"<<endl;
+        LocationMenu();
+    }
+
+
 
 
     
-
-    void clubInfo(){
-        cout<< "Would you like to know more about clubs?"<<endl;
-    }
-    void finAid(){
-        cout<< "Would you like to know more about financial aids"<<endl;
-    }
-    void location(){
-        cout<< "What location are you looking for?"<<endl;
-    }
-    void transfer(){
-        cout<< "Would you like to know more more about transfer options?"<<endl;
+    void transfer(){    //Otputs transfer information
+        cout<< "BMCC has articulation agreements with several four year colleges to";
+        cout<<" allow you to seamlessly continue your education there."<<endl;
     }
 
 
 
-}
+    void ClubMenu(){               //Outputs clubs options
+        cout<<"1.Club hours and dates"<<endl;
+        cout<<"2.How to contact OSA"<<endl;
+        cout<<"3.List of clubs"<<endl;
+        cout<<"4.How to create a club"<<endl;
+        cout<<"5.How to register for a club"<<endl;
+        cout<<"6.Return to main menu"<<endl;
+    }
 
+    void FinaidMenu(){          //Outputs Finaid options
+        cout<<"1.Types of financial aid"<<endl;
+        cout<<"2.Financial Aid office hours"<<endl;
+        cout<<"3.How to contact the Financial Aid office"<<endl;
+        cout<<"4.Return to main menu"<<endl;
+    }
+
+    void LocationMenu(){        //Outputs Location options
+        cout<<"1.Fiterman hall"<<endl; 
+        cout<<"2.Murray"<<endl;
+        cout<<"3.Main campus"<<endl;
+        cout<<"4.Return to main menu"<<endl;
+    }
+
+};
