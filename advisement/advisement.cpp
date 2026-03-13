@@ -17,7 +17,7 @@ void advisement:: PrintMajors()
     cout << "3.Computer Network Technology\n";
     cout << "4.Geographic Information Science\n";
 }
-void advisement:: PrintYearPlan()
+void advisement:: PrintYearPlan()//printing year plan
 {
     cout << "Do you want to graduate on a 2 year plan or a 3 year plan? (Required)\n\n";
     cout << "1. 2 years plan.\n";
