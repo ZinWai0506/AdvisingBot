@@ -1,12 +1,10 @@
 #include <iostream>
 #include "advisement.h"
 using namespace std;
-void advisement:: advisementOPT()
+void advisement::advisementOPT()
 
 {
-    cout << "Welcome to Chatbot Advising! First let's start off by asking
-        some important questions so I can more fully understand what information 
-        you need! First off: what question did you have?\n\n";
+    cout << "Welcome to Chatbot Advising! First let's start off by asking some important questions so I can more fully understand what information you need! First off: what question did you have?\n\n";
     cout << "1.How many credits do I need to take this semester?" << endl;
     cout << "2.What classes do I have to take?" << endl;
     cout << "3.How many credits do I still need to take?" << endl;
