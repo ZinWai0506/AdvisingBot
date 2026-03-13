@@ -19,7 +19,8 @@ using namespace std;
 
 int main () {
 
-    bmccLogo();
+    //bmccLogo();
+    
     welcomePrinter();
     return 0;
 
