@@ -1,7 +1,10 @@
 /*
 
  ---------- code to run program ----------
-g++ main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp -o main && ./main  
+g++ main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp -o main && ./main 
+
+
+to update: 
  -----------------------------------------   
 
 prof said need to use:
