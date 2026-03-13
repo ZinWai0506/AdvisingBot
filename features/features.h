@@ -92,4 +92,9 @@ class features{
         cout<<"4.Return to main menu"<<endl;
     }
 
+
+    void ClbHours(){
+        cout<<"Club hours are on Wednesdays from 2:00 p.m. - 3:50 p.m"<<endl;
+
+    }
 };
