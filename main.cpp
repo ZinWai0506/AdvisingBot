@@ -18,8 +18,9 @@ pointer
 using namespace std;
 
 int main () {
-    //tadii was here 
+
+    bmccLogo();
     welcomePrinter();
     return 0;
-    cout << "bleh";
+
 }
