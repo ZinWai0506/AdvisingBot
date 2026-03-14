@@ -1,6 +1,6 @@
-using namespace std;
-#include <iostream>
 #pragma once
+#include <iostream>
+using namespace std;
 
 
 class club{    //All information about clubs
@@ -65,11 +65,13 @@ public:
 
 
 class locationInf{ //All information about locations
+    public:
     void location();    //Can be used in reading from user output
     void LocationMenu();        //Outputs Location options
 };
 
 
 class Transfer{  //All information about transfer
+    public:
     void transfer();    //Otputs transfer information
 };
