@@ -11,6 +11,7 @@ class ai{
     advisement adv;   //advisement object 
     club clb;     //club object
     
+     
 
     string usInput;        //Actual user input 
 
@@ -26,8 +27,8 @@ class ai{
     
 
 
-   void advChecker();
+   void advChecker(int&);
    
-   void clbChecker();
+   void clbChecker(int&);
 
 };

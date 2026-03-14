@@ -6,7 +6,7 @@
 
 
 //TODO if Checker find mathces it should assign choice from main to corresponding value
-void ai::advChecker(){            //checks if users output matches with dictionary 
+void ai::advChecker(int &choice){            //checks if users output matches with dictionary 
     for (string i: advDictionary){
         if(usInput == i || usInput == allLowerCase(i)){
             choice = 1;
@@ -26,7 +26,7 @@ void ai::advChecker(){            //checks if users output matches with dictiona
 
 
 
-void ai::clbChecker(){  //checks if users output matches with dictionary
+void ai::clbChecker(int &choice){  //checks if users output matches with dictionary
     for (string i: clbDictionary){
         if(usInput == i|| usInput == allLowerCase(i)){
             choice = 2;

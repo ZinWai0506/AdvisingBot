@@ -23,12 +23,12 @@ pointer
 #include "advisement/advisement.h"
 #include "ai.h"
 using namespace std;
-int choice;
+
 
 int main () {
     //Tadii: CHANGES: Choice variable was 
     //transfered into utils.h because I need this variable to be accesible in ai.h
-    
+    int choice;
     bool currentlyRunning = true;
 
     while (currentlyRunning) {
@@ -47,6 +47,7 @@ int main () {
         
         //TODO create an object from ai.h and use variable 
         //usInput whenever user input isn't equal to integer(!variable choice)
+
         switch (choice) {
             case 1: {
                 advisement adv;
