@@ -22,4 +22,4 @@ vector<string> readFileLines(string filename);
 void writeFile(string filename, string content);
 void appendFile(string filename, string content);
 
-int choice;//Checks user choice;
+//int choice;//Checks user choice;

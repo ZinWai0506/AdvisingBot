@@ -23,6 +23,7 @@ pointer
 #include "advisement/advisement.h"
 #include "ai.h"
 using namespace std;
+int choice;
 
 int main () {
     //Tadii: CHANGES: Choice variable was 

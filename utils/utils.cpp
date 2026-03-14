@@ -301,4 +301,4 @@ void appendFile(string filename, string content) {
 }
 
 
-int choice; //Checks user choice
+//int choice; //Checks user choice
