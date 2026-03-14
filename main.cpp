@@ -29,6 +29,7 @@ int main () {
     //Tadii: CHANGES: Choice variable was 
     //transfered into utils.h because I need this variable to be accesible in ai.h
     int choice;
+    string strChoice;
     bool currentlyRunning = true;
 
     while (currentlyRunning) {
@@ -42,11 +43,15 @@ int main () {
         cout << "5. Transfer Information" << endl;
         cout << "6. Exit" << endl;
         cout << endl;
-
-        choice = getUserInput(1, 6);
         
-        //TODO create an object from ai.h and use variable 
-        //usInput whenever user input isn't equal to integer(!variable choice)
+        choice = getUserInput(1, 6, strChoice);
+
+        if (choice == 0) {
+            ai assistant;
+            assistant.usInput = strChoice;
+            assistant.advChecker(choice);
+            assistant.clbChecker(choice);
+        }
 
         switch (choice) {
             case 1: {

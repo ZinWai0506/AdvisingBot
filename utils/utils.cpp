@@ -113,37 +113,22 @@ user enters a valid number.
 TO USE CALL: int choice = getUserInput(1, 6);
 
 */
-int getUserInput(int min, int max) {
-    int choice;
-    while (true) {
-        cout << "Enter your choice (" << min << "-" << max << "): ";
-        cin >> choice;
-
-        if (choice < min || choice > max) {
-            cin.ignore(1000, '\n');
-            cout << "Please enter a number between " << min << " and " << max << "." << endl;
-        }
-        else {
-            cin.ignore(1000, '\n');
-            return choice;
-        }
-    }
-}
-
-
-/*
-
-Reads a full line of text from the user and returns it as a string.
-Uses getline so it grabs the whole line including spaces, not just one word.
-
-TO USE CALL: string userResponse = getInput();
-
-*/
-string getLine() {
+int getUserInput(int min, int max, string &strInput) {
     string input;
-    cout << ">> ";
+    cout << "Enter your choice (" << min << "-" << max << ") or type a question: ";
     getline(cin, input);
-    return input;
+
+    // check if they typed a number in range
+    if (input == "1" || input == "2" || input == "3" || input == "4" || input == "5" || input == "6" ||
+        input == "7" || input == "8" || input == "9" || input == "10" || input == "11" || input == "12" ||
+        input == "13" || input == "14" || input == "15" || input == "16" || input == "17" || input == "18" ||
+        input == "19" || input == "20" || input == "21" || input == "22" || input == "23") {
+        return stoi(input);
+    }
+
+    // not a number, save the text
+    strInput = input;
+    return 0;
 }
 
 

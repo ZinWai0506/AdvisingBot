@@ -1,10 +1,12 @@
 #include <iostream>
 #include "advisement.h"
+#include "utils.h" // hey man, put in utils.h for ya. called it on line 8 to print header. now you can use my util functions
 using namespace std;
 void advisement::advisementOPT()
 
 {
-    cout << "Welcome to Chatbot Advising! First let's start off by asking some important questions so I can more fully understand what information you need! First off: what question did you have?\n\n";
+    printHeader("Welcome to Chatbot Advising!");
+    cout << "First let's start off by asking some important questions so I can more fully understand what information you need! First off: what question did you have?\n\n";
     cout << "1.How many credits do I need to take this semester?" << endl;
     cout << "2.What classes do I have to take?" << endl;
     cout << "3.How many credits do I still need to take?" << endl;
