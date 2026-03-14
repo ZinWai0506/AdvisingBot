@@ -57,7 +57,13 @@ class club{    //All information about clubs
 class Finaid{   //All information about Finaid
 public:
     void FinaidMenu();          //Outputs Finaid options
-    void finAid();     //Can be used in reading from user output  
+    void finAid();     //Can be used in reading from user output 
+    void tpsOfFinaid(); 
+    void finAidOfficeHours();
+    void finAidContact();
+    void finGrants();
+    void finLoans();
+    void finScholarships();
 };
 
 

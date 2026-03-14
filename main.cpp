@@ -26,8 +26,7 @@ using namespace std;
 
 
 int main () {
-    //Tadii: CHANGES: Choice variable was 
-    //transfered into utils.h because I need this variable to be accesible in ai.h
+    
     int choice;
     string strChoice;
     bool currentlyRunning = true;
@@ -97,6 +96,7 @@ int main () {
                         break;
                     }
                     case 6: {
+                        //TODO make return to main menu
                         tempPause();
                         break;
                     }
@@ -106,11 +106,65 @@ int main () {
                 break;
             }
             // -------------- Fincial Aid ---------------
-            case 3: {
+            case 3: {//tpsOfFinaid()
                 Finaid fin;
                 fin.finAid();
-                tempPause(); // placeholder
+                getUserInput(choice);
+                switch (choice) {
+                        //----------------types of financial aid-----------
+                    case 1: {
+                        fin.tpsOfFinaid();
+                        getUserInput(choice);
+                        switch (choice) {
+                            case 1: {
+                                fin.finGrants();
+                                tempPause();
+                                break;
+                            }
+                            case 2: {
+                                fin.finLoans();
+                                tempPause();
+                                break;
+                            }
+                            case 3: {
+                                fin.finScholarships();
+                                tempPause();
+                                break;
+                            }
+                            case 4: {
+                                //TODO return to finAid menu
+                                tempPause();
+                                break;
+                            }
+                            case 5: {
+                                //TODO return to main menu
+                                tempPause();
+                                break;
+                            }
+                       
+                        }
+                        break;
+
+                        //-------------------------------------------------            
+                    }
+                    case 2: {
+                        fin.finAidOfficeHours();
+                        tempPause();
+                        break;
+                    }
+                    case 3: {
+                        fin.finAidContact();
+                        tempPause();
+                        break;
+                    }
+                    case 4: {
+                        //TODO return to finAid menu
+                        tempPause();
+                        break;
+                    }
+                }   
                 break;
+                
             }
             // ------------ Campus Locations ------------
             case 4: {
