@@ -230,12 +230,7 @@ vector<string> readFileLines(string filename) {
     ifstream file(filename);
     vector<string> lines;
     string line;
-
-    if (!file.is_open()) {
-        cout << "Error: Could not open file " << filename << endl;
-        return lines;
-    }
-
+    
     while (getline(file, line)) {
         lines.push_back(line);
     }
@@ -269,12 +264,6 @@ TO USE CALL: writeFile("features/club_information.txt", "Chess Club\nArt Club\n"
 */
 void writeFile(string filename, string content) {
     ofstream file(filename);
-
-    if (!file.is_open()) {
-        cout << "Error: Could not open file " << filename << endl;
-        return;
-    }
-
     file << content;
     file.close();
 }
@@ -307,12 +296,6 @@ TO USE CALL: appendFile("features/club_information.txt", "New Club Name\n");
 */
 void appendFile(string filename, string content) {
     ofstream file(filename, ios::app);
-
-    if (!file.is_open()) {
-        cout << "Error: Could not open file " << filename << endl;
-        return;
-    }
-
     file << content;
     file.close();
 }

@@ -50,31 +50,31 @@ int main () {
             case 1: {
                 advisement adv;
                 adv.advisementOPT();
-                tempPause(); // placeholder - remove once advisement handles its own input
+                tempPause(); // placeholder
                 break;
             }
             case 2: {
                 club clb;
                 clb.clubInfo();
-                tempPause(); // placeholder - remove once clubs handles its own input
+                tempPause(); // placeholder
                 break;
             }
             case 3: {
                 Finaid fin;
                 fin.finAid();
-                tempPause(); // placeholder - remove once finaid handles its own input
+                tempPause(); // placeholder
                 break;
             }
             case 4: {
                 locationInf loc;
                 loc.location();
-                tempPause(); // placeholder - remove once location handles its own input
+                tempPause(); // placeholder
                 break;
             }
             case 5: {
                 Transfer trn;
                 trn.transfer();
-                tempPause(); // placeholder - remove once transfer handles its own input
+                tempPause(); // placeholder
                 break;
             }
             case 6: {
