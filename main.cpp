@@ -21,12 +21,13 @@ pointer
 #include "utils/utils.h"
 #include "features/features.h"
 #include "advisement/advisement.h"
-#include "AI/ai.h"
+#include "ai.h"
 using namespace std;
 
 int main () {
-
-    int choice;
+    //Tadii: CHANGES: Choice variable was 
+    //transfered into utils.h because I need this variable to be accesible in ai.h
+    
     bool currentlyRunning = true;
 
     while (currentlyRunning) {
@@ -42,7 +43,9 @@ int main () {
         cout << endl;
 
         choice = getUserInput(1, 6);
-
+        
+        //TODO create an object from ai.h and use variable 
+        //usInput whenever user input isn't equal to integer(!variable choice)
         switch (choice) {
             case 1: {
                 advisement adv;

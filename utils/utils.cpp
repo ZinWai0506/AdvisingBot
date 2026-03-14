@@ -316,3 +316,6 @@ void appendFile(string filename, string content) {
     file << content;
     file.close();
 }
+
+
+int choice; //Checks user choice
