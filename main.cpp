@@ -32,24 +32,20 @@ int main () {
     string strChoice;
     bool currentlyRunning = true;
 
+    //loops runs untill currentlyRunning is set to flase
     while (currentlyRunning) {
         clearScreen();
+
         bmccLogo();
         printHeader("BMCC ADVISOR BOT - MAIN MENU");
-        cout << "1. Advisement" << endl;
-        cout << "2. Club Information" << endl;
-        cout << "3. Financial Aid" << endl;
-        cout << "4. Campus Locations" << endl;
-        cout << "5. Transfer Information" << endl;
-        cout << "6. Exit" << endl;
-        cout << endl;
+        printMainMenu();
         
         getUserInput(strChoice);
 
-        if (strChoice == "1" || strChoice == "2" || strChoice == "3" ||
-            strChoice == "4" || strChoice == "5" || strChoice == "6") {
+        if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6") {
             choice = stoi(strChoice);
-        } else {
+        } 
+        else {
             choice = 0;
             ai assistant;
             assistant.usInput = strChoice;
@@ -57,6 +53,7 @@ int main () {
             assistant.clbChecker(choice);
         }
 
+        //main switch logic
         switch (choice) {
             // ---------- Advisement ----------
             case 1: {

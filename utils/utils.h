@@ -10,6 +10,7 @@ void welcomePrinter();
 void clearScreen();
 void printDivider();
 void printHeader(string title);
+void printMainMenu();
 void tempPause();
 
 void getUserInput(int &choice);
