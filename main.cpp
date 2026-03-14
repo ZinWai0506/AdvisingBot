@@ -58,12 +58,14 @@ int main () {
         }
 
         switch (choice) {
+            // ---------- Advisement ----------
             case 1: {
                 advisement adv;
                 adv.advisementOPT();
                 tempPause(); // placeholder
                 break;
             }
+            // ------------- Clubs ------------
             case 2: {
                 club clb;
                 clb.clubInfo();
@@ -103,24 +105,28 @@ int main () {
                 //tempPause(); // placeholder
                 break;
             }
+            // -------------- Fincial Aid ---------------
             case 3: {
                 Finaid fin;
                 fin.finAid();
                 tempPause(); // placeholder
                 break;
             }
+            // ------------ Campus Locations ------------
             case 4: {
                 locationInf loc;
                 loc.location();
                 tempPause(); // placeholder
                 break;
             }
+            // ---------- Transfer Information ----------
             case 5: {
                 Transfer trn;
                 trn.transfer();
                 tempPause(); // placeholder
                 break;
             }
+            // -------------- Exit Program --------------
             case 6: {
                 currentlyRunning = false;
                 break;
