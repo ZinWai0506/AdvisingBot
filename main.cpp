@@ -2,10 +2,10 @@
 
  ---------- code to run program ----------
 macOS/windows terminal:
-g++ -I features -I advisement -I utils -I AI main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp AI/ai.cpp -o main && ./main
+g++ -I features -I advisement -I utils main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp ai.cpp -o main && ./main
 
 Windows PowerShell:
-g++ -I features -I advisement -I utils -I AI main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp AI/ai.cpp -o main.exe; if ($?) { ./main.exe }
+g++ -I features -I advisement -I utils main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp ai.cpp -o main.exe; if ($?) { ./main.exe }
  -----------------------------------------
 
 prof said need to use:
