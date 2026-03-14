@@ -97,6 +97,16 @@ void printHeader(string title) {
 }
 
 
+void printMainMenu() {
+    cout << "1. Advisement" << endl;
+    cout << "2. Club Information" << endl;
+    cout << "3. Financial Aid" << endl;
+    cout << "4. Campus Locations" << endl;
+    cout << "5. Transfer Information" << endl;
+    cout << "6. Exit" << endl;
+    cout << endl;
+}
+
 // just a temp function we dont have shit setup yet so im just having user press enter instead of actual inputs
 void tempPause() {
     cout << endl;
