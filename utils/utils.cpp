@@ -113,22 +113,17 @@ user enters a valid number.
 TO USE CALL: int choice = getUserInput(1, 6);
 
 */
-int getUserInput(int min, int max, string &strInput) {
-    string input;
-    cout << "Enter your choice (" << min << "-" << max << ") or type a question: ";
-    getline(cin, input);
+// for numbers (sub-menus)
+void getUserInput(int &choice) {
+    cout << ">> ";
+    cin >> choice;
+    cin.ignore(1000, '\n');
+}
 
-    // check if they typed a number in range
-    if (input == "1" || input == "2" || input == "3" || input == "4" || input == "5" || input == "6" ||
-        input == "7" || input == "8" || input == "9" || input == "10" || input == "11" || input == "12" ||
-        input == "13" || input == "14" || input == "15" || input == "16" || input == "17" || input == "18" ||
-        input == "19" || input == "20" || input == "21" || input == "22" || input == "23") {
-        return stoi(input);
-    }
-
-    // not a number, save the text
-    strInput = input;
-    return 0;
+// for strings (AI input)
+void getUserInput(string &strInput) {
+    cout << ">> ";
+    getline(cin, strInput);
 }
 
 

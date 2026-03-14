@@ -12,7 +12,8 @@ void printDivider();
 void printHeader(string title);
 void tempPause();
 
-int getUserInput(int min, int max, string &strInput);
+void getUserInput(int &choice);
+void getUserInput(string &strInput);
 string allLowerCase(string str);
 
 // file I/O

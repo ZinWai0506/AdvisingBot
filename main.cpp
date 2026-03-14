@@ -44,9 +44,13 @@ int main () {
         cout << "6. Exit" << endl;
         cout << endl;
         
-        choice = getUserInput(1, 6, strChoice);
+        getUserInput(strChoice);
 
-        if (choice == 0) {
+        if (strChoice == "1" || strChoice == "2" || strChoice == "3" ||
+            strChoice == "4" || strChoice == "5" || strChoice == "6") {
+            choice = stoi(strChoice);
+        } else {
+            choice = 0;
             ai assistant;
             assistant.usInput = strChoice;
             assistant.advChecker(choice);
@@ -63,7 +67,40 @@ int main () {
             case 2: {
                 club clb;
                 clb.clubInfo();
-                tempPause(); // placeholder
+                getUserInput(choice);
+                switch (choice) {
+                    case 1: {
+                        clb.ClbHours();
+                        tempPause();
+                        break;
+                    }
+                    case 2: {
+                        clb.OSA();
+                        tempPause();
+                        break;
+                    }
+                    case 3: {
+                        clb.ClbList();
+                        tempPause();
+                        break;
+                    }
+                    case 4: {
+                        clb.crtClub();
+                        tempPause();
+                        break;
+                    }
+                    case 5: {
+                        //not ready
+                        tempPause();
+                        break;
+                    }
+                    case 6: {
+                        tempPause();
+                        break;
+                    }
+
+                }
+                //tempPause(); // placeholder
                 break;
             }
             case 3: {
