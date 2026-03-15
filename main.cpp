@@ -6,6 +6,9 @@ g++ -I features -I advisement -I utils main.cpp features/features.cpp advisement
 
 Windows PowerShell:
 g++ -I features -I advisement -I utils main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp ai.cpp -o main.exe; if ($?) { ./main.exe }
+
+code for tom's stupid MSVC bullshit windows envirement only:
+C:\Users\Tom\build.bat /I features /I advisement /I utils main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp ai.cpp; if ($?) { .\main.exe }
  -----------------------------------------
 
 prof said need to use:
@@ -180,6 +183,11 @@ int main () {
             // -------------- Exit Program --------------
             case 6: {
                 currentlyRunning = false;
+                break;
+            }
+            default: {
+                cout << "INVALID INPUT! TRY AGAIN" << endl;
+                tempPause();
                 break;
             }
         }
