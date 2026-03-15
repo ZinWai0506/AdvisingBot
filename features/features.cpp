@@ -1,24 +1,77 @@
 #include "features.h"
+#include "../utils/utils.h"
+#include "../ai.h"
 #include <iostream>
 using namespace std;
 
 
+//TODO: instead of nested switches, maybe we can have each option be a function that 
+//calls the next menu and so on, for example clubInfo() would call ClubMenu() 
+//and then depending on user input it would call the corresponding function for that option. 
+//This way we can avoid nested switches and make the code more modular and easier to read.
 
 
-void club::clubInfo(){    //Can be used in reading from user output
-    cout<< "What would you like to know more about clubs?"<<endl;
-    club::ClubMenu();
-}
+
+
+
+//TODO I still can do switches but here for each function, and then from switches I can also call my AI functions and compare words
+
+
+// void club::clubInfo(){    //Can be used in reading from user output
+//     cout<< "What would you like to know more about clubs?"<<endl;
+//     club::ClubMenu();
+// }
  
   
 
 void club::ClubMenu(){               //Outputs clubs options
+    int choice;
+    string strChoice;
+
+    if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6") {
+        choice = stoi(strChoice);
+    } 
+    else {
+        choice = 0;
+        ai assistant;
+        assistant.usInput = strChoice;
+        //assistant.advChecker(choice);
+        //assistant.clbChecker(choice);
+        assistant.universalCheck(choice, assistant.advDictionary, 1);  //(choice, dictionary, value to assign if match)
+        assistant.universalCheck(choice, assistant.clbDictionary, 2);   
+    }
+    
+    cout<< "What would you like to know more about clubs?"<<endl;
     cout<<"1.Club hours and dates"<<endl;
     cout<<"2.How to contact OSA"<<endl;
     cout<<"3.List of clubs"<<endl;
     cout<<"4.How to create a club"<<endl;
     cout<<"5.How to register for a club"<<endl;
     cout<<"6.Return to main menu"<<endl;
+    getUserInput(choice);
+    switch (choice){
+        case 1:
+        ClbHours();
+        break;
+        case 2:
+        OSA();
+        break;
+        case 3:
+        ClbList();
+        break;
+        case 4:
+        crtClub();
+        break;
+        case 5:
+        break;
+        case 6:
+        break;
+        default:
+        break;
+
+    
+    }
+    
 }
 
 
@@ -147,7 +200,18 @@ void locationInf::LocationMenu(){        //Outputs Location options
     cout<<"4.Return to main menu"<<endl;
 }
 
-//TODO add more functions for each location
+void locationInf::locFiterman(){
+    cout<<"Fiterman Hall is located on 245 Greenwich St."<<endl;
+}
+
+void locationInf::locMurray(){
+    cout<<"The Murray building is located on 70 Murray Street"<<endl;
+}
+
+void locationInf::locMain(){
+    cout<<"The main campus is located on 199 Chambers st."<<endl;
+}
+
 
 
 

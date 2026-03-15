@@ -41,7 +41,7 @@ class club{    //All information about clubs
 
     }
     */
-    void clubInfo();    //Can be used in reading from user output
+    // void clubInfo();    //Can be used in reading from user output
     void ClubMenu();               //Outputs clubs options
     void ClbHours();  //outputs club hours
     void ClbList();
@@ -74,6 +74,9 @@ class locationInf{ //All information about locations
     public:
     void location();    //Can be used in reading from user output
     void LocationMenu();        //Outputs Location options
+    void locFiterman();
+    void locMurray();
+    void locMain();
 };
 
 

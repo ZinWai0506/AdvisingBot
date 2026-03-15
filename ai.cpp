@@ -2,35 +2,93 @@
 #include "features/features.h"
 #include "advisement/advisement.h"
 #include "utils/utils.h"
+#include <vector>
+#include <string>
 
 
+//from user input (if there is space between them, then it's separete words).
+//Then I check each word separetely in my functions advChecke(), clbChecker() etc...
 
-//TODO if Checker find mathces it should assign choice from main to corresponding value
-void ai::advChecker(int &choice){            //checks if users output matches with dictionary 
-    for (string i: advDictionary){
-        if(usInput == i || usInput == allLowerCase(i)){
-            choice = 1;
+void ai::wordsIsolation(){      //Isolates each word and put them into vector isoWords
+    isoWords.clear();
+    string current = "";
+    for(char i: usInput){
+        if(!isspace(i)){
+            current += i;
+        }
+        else {
+            if(!current.empty()){
+                isoWords.push_back(current);
+                current = "";
+            }
         }
     }
-    for (string i: advMajors){
-        if(usInput == i || usInput == allLowerCase(i)){
-            adv.PrintMajors();
-        }
-    }
-     for (string i: advGrad){
-        if(usInput == i|| usInput == allLowerCase(i)){
-            adv.PrintYearPlan();
-        }
-    }
-}
-
-
-
-void ai::clbChecker(int &choice){  //checks if users output matches with dictionary
-    for (string i: clbDictionary){
-        if(usInput == i|| usInput == allLowerCase(i)){
-            choice = 2;
-        }
+    if(!current.empty()){
+        isoWords.push_back(current);
     }
 }
 
+
+
+//if Checker find mathces it should assign choice from main to corresponding value
+// void ai::advChecker(int &choice){            //checks if users output matches with dictionary 
+
+//     wordsIsolation(); //puts each word into vector isoWords
+    
+
+//     for (string keyword: advDictionary){
+
+//         for (string word: isoWords){
+//             if(allLowerCase(word) == allLowerCase(keyword)){
+//                 choice = 1;
+//             }
+//         }
+        
+//     }
+//     isoWords.clear();
+// }
+
+
+
+// void ai::clbChecker(int &choice){  //checks if users output matches with dictionary
+//     wordsIsolation(); //puts each word into vector isoWords
+    
+//     for (string keyword: clbDictionary){
+//         for (string word: isoWords){
+//             if(allLowerCase(word) == allLowerCase(keyword)){
+//                 choice = 2;
+//             }
+//         }
+//     }
+//     isoWords.clear();
+// }
+
+
+//TODO make functions for each part in first menu, then make functions for each part in inner menu
+
+
+
+
+
+
+//It's a single checker function for where you should choose Dictionary as an argument
+//for example Checker(choice, clbDictionary, number such as choice = number)
+// is gonna compare each word with only words from clbDictionary
+      
+void ai::universalCheck(int &choice, vector <string> dictionary, int numOfChoice){ 
+    //int &choice is your actual choice as string or number
+    //vector <string> dictionary it's a dictionary that you want to use
+    //int numOfChoice is actual number that you want to assign choise for
+
+    wordsIsolation(); //puts each word into vector isoWords
+    for (string word: isoWords){
+        for (string keyword: dictionary){
+            if(allLowerCase(word) == allLowerCase(keyword)){
+                choice = numOfChoice;
+            }
+        }
+    }
+
+    isoWords.clear();
+
+}

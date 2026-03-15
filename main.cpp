@@ -25,7 +25,8 @@ pointer
 using namespace std;
 
 
-int main () {
+int main () { 
+    //TODO what's the alternative to switches?
     
     int choice;
     string strChoice;
@@ -48,8 +49,10 @@ int main () {
             choice = 0;
             ai assistant;
             assistant.usInput = strChoice;
-            assistant.advChecker(choice);
-            assistant.clbChecker(choice);
+            //assistant.advChecker(choice);
+            //assistant.clbChecker(choice);
+            assistant.universalCheck(choice, assistant.advDictionary, 1);  //(choice, dictionary, value to assign if match)
+            assistant.universalCheck(choice, assistant.clbDictionary, 2);   
         }
 
         //main switch logic
@@ -64,8 +67,9 @@ int main () {
             // ------------- Clubs ------------
             case 2: {
                 club clb;
-                clb.clubInfo();
-                getUserInput(choice);
+                clb.ClubMenu();
+                //getUserInput(choice);
+                /*
                 switch (choice) {
                     case 1: {
                         clb.ClbHours();
@@ -99,7 +103,8 @@ int main () {
                     }
 
                 }
-                //tempPause();
+                    */
+                tempPause();
                 break;
             }
             // -------------- Fincial Aid ---------------
@@ -107,7 +112,7 @@ int main () {
                 Finaid fin;
                 fin.finAid();
                 getUserInput(choice);
-                switch (choice) {
+                /*switch (choice) {
                         //----------------types of financial aid-----------
                     case 1: {
                         fin.tpsOfFinaid();
@@ -159,7 +164,8 @@ int main () {
                         tempPause();
                         break;
                     }
-                }   
+                }  */
+                tempPause();
                 break;
                 
             }
@@ -180,6 +186,9 @@ int main () {
             // -------------- Exit Program --------------
             case 6: {
                 currentlyRunning = false;
+                break;
+            }
+            default:{
                 break;
             }
         }
