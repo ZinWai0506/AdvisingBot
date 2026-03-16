@@ -50,8 +50,6 @@ int main () {
             choice = 0;
             ai assistant;
             assistant.usInput = strChoice;
-            //assistant.advChecker(choice);
-            //assistant.clbChecker(choice);
             assistant.universalCheck(choice, assistant.advDictionary, 1);  //(choice, dictionary, value to assign if match)
             assistant.universalCheck(choice, assistant.clbDictionary, 2);   
         }
@@ -62,7 +60,7 @@ int main () {
             case 1: {
                 advisement adv;
                 adv.CNT();
-                tempPause(); // placeholder
+                tempPause();
                 break;
             }
             // ------------- Clubs ------------
@@ -84,28 +82,28 @@ int main () {
             case 4: {
                 locationInf loc;
                 loc.location();
-                tempPause(); // placeholder
+                tempPause();
                 break;
             }
             // ---------- Transfer Information ----------
             case 5: {
                 Transfer trn;
                 trn.transfer();
-                tempPause(); // placeholder
+                tempPause();
                 break;
             }
             // ----------- Class Information -----------
             case 6: {
                 printHeader("CLASS INFORMATION");
-                cout << "Coming soon!" << endl;
-                tempPause(); // placeholder - waiting on classmates
+                cout << "--Work In Progress--" << endl;
+                tempPause(); // placeholder; tadiiii dooooo thisssss
                 break;
             }
             // -------------- Major Info ---------------
             case 7: {
                 printHeader("MAJOR INFO - CNT");
-                cout << "Coming soon!" << endl;
-                tempPause(); // placeholder - waiting on classmates
+                cout << "--Work In Progress--" << endl;
+                tempPause(); // placeholder; tadiii or zin
                 break;
             }
             // -------------- Exit Program --------------
