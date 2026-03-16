@@ -4,12 +4,11 @@ using namespace std;
 
 class advisement{
 private:
-    string ClassQst;
-    string CreditQst;
-    string majors;
+    int CHOICE;
 public:
-    void advisementOPT();
-    void PrintMajors();
-    void PrintYearPlan();
 
+    void degreeWorks2Years();
+    void CNT();
+    void degreeWorks3Years();
+    
 };

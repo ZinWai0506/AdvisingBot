@@ -63,7 +63,7 @@ int main () {
             // ---------- Advisement ----------
             case 1: {
                 advisement adv;
-                adv.advisementOPT();
+                adv.CNT();
                 tempPause(); // placeholder
                 break;
             }
