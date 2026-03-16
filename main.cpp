@@ -28,9 +28,7 @@ pointer
 using namespace std;
 
 
-int main () { 
-    //TODO what's the alternative to switches?
-    
+int main () {
     int choice;
     string strChoice;
     bool currentlyRunning = true;
@@ -45,7 +43,7 @@ int main () {
         
         getUserInput(strChoice);
 
-        if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6") {
+        if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6" || strChoice == "7" || strChoice == "8") {
             choice = stoi(strChoice);
         } 
         else {
@@ -71,106 +69,16 @@ int main () {
             case 2: {
                 club clb;
                 clb.ClubMenu();
-                //getUserInput(choice);
-                /*
-                switch (choice) {
-                    case 1: {
-                        clb.ClbHours();
-                        tempPause();
-                        break;
-                    }
-                    case 2: {
-                        clb.OSA();
-                        tempPause();
-                        break;
-                    }
-                    case 3: {
-                        clb.ClbList();
-                        tempPause();
-                        break;
-                    }
-                    case 4: {
-                        clb.crtClub();
-                        tempPause();
-                        break;
-                    }
-                    case 5: {
-                        //not ready
-                        tempPause();
-                        break;
-                    }
-                    case 6: {
-                        //TODO make return to main menu
-                        tempPause();
-                        break;
-                    }
-
-                }
-                    */
                 tempPause();
                 break;
             }
-            // -------------- Fincial Aid ---------------
-            case 3: {//tpsOfFinaid()
+            // -------------- Financial Aid ---------------
+            case 3: {
                 Finaid fin;
                 fin.finAid();
                 getUserInput(choice);
-                /*switch (choice) {
-                        //----------------types of financial aid-----------
-                    case 1: {
-                        fin.tpsOfFinaid();
-                        getUserInput(choice);
-                        switch (choice) {
-                            case 1: {
-                                fin.finGrants();
-                                tempPause();
-                                break;
-                            }
-                            case 2: {
-                                fin.finLoans();
-                                tempPause();
-                                break;
-                            }
-                            case 3: {
-                                fin.finScholarships();
-                                tempPause();
-                                break;
-                            }
-                            case 4: {
-                                //TODO return to finAid menu
-                                tempPause();
-                                break;
-                            }
-                            case 5: {
-                                //TODO return to main menu
-                                tempPause();
-                                break;
-                            }
-                       
-                        }
-                        break;
-
-                        //-------------------------------------------------            
-                    }
-                    case 2: {
-                        fin.finAidOfficeHours();
-                        tempPause();
-                        break;
-                    }
-                    case 3: {
-                        fin.finAidContact();
-                        tempPause();
-                        break;
-                    }
-                    case 4: {
-                        //TODO return to finAid menu
-                        tempPause();
-                        break;
-                    }
-                }  */
                 tempPause();
                 break;
-                
             }
             // ------------ Campus Locations ------------
             case 4: {
@@ -186,8 +94,28 @@ int main () {
                 tempPause(); // placeholder
                 break;
             }
-            // -------------- Exit Program --------------
+            // ----------- Class Information -----------
             case 6: {
+                printHeader("CLASS INFORMATION");
+                cout << "Coming soon!" << endl;
+                tempPause(); // placeholder - waiting on classmates
+                break;
+            }
+            // -------------- Major Info ---------------
+            case 7: {
+                printHeader("MAJOR INFO - CNT");
+                cout << "Coming soon!" << endl;
+                tempPause(); // placeholder - waiting on classmates
+                break;
+            }
+            // -------------- Exit Program --------------
+            case 8: {
+                clearScreen();
+                bmccLogo();
+                printHeader("THANK YOU FOR USING BMCC ADVISOR BOT");
+                cout << "Best of luck wth your studies!" << endl;
+                cout << "Please visit bmcc.cuny.edu for more infoormation." << endl;
+                cout << endl;
                 currentlyRunning = false;
                 break;
             }

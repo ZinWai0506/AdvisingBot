@@ -103,7 +103,9 @@ void printMainMenu() {
     cout << "3. Financial Aid" << endl;
     cout << "4. Campus Locations" << endl;
     cout << "5. Transfer Information" << endl;
-    cout << "6. Exit" << endl;
+    cout << "6. Class Information" << endl;
+    cout << "7. Major Info" << endl;
+    cout << "8. Exit" << endl;
     cout << endl;
 }
 
