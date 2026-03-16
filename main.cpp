@@ -43,7 +43,7 @@ int main () {
         
         getUserInput(strChoice);
 
-        if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6" || strChoice == "7" || strChoice == "8") {
+        if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6") {
             choice = stoi(strChoice);
         } 
         else {
@@ -92,22 +92,8 @@ int main () {
                 tempPause();
                 break;
             }
-            // ----------- Class Information -----------
-            case 6: {
-                printHeader("CLASS INFORMATION");
-                cout << "--Work In Progress--" << endl;
-                tempPause(); // placeholder; tadiiii dooooo thisssss
-                break;
-            }
-            // -------------- Major Info ---------------
-            case 7: {
-                printHeader("MAJOR INFO - CNT");
-                cout << "--Work In Progress--" << endl;
-                tempPause(); // placeholder; tadiii or zin
-                break;
-            }
             // -------------- Exit Program --------------
-            case 8: {
+            case 6: {
                 clearScreen();
                 bmccLogo();
                 printHeader("THANK YOU FOR USING BMCC ADVISOR BOT");
