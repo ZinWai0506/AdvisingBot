@@ -17,9 +17,6 @@ files
 array 
 vector 
 pointer
-
-
-
 */
 
 #include <iostream>
@@ -112,7 +109,5 @@ int main () {
             }
         }
     }
-
     return 0;
-
 }
