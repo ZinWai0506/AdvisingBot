@@ -3,8 +3,6 @@
 using namespace std;
 
 class advisement{
-private:
-    int CHOICE;
 public:
 
     void degreeWorks2Years();
