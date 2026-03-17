@@ -2,13 +2,14 @@
 #include "../utils/utils.h"
 #include "../ai.h"
 #include <iostream>
+#include <fstream>
 using namespace std;
 
 
 //TODO: instead of nested switches, maybe we can have each option be a function that 
 //calls the next menu and so on, for example clubInfo() would call ClubMenu() 
 //and then depending on user input it would call the corresponding function for that option. 
-//This way we can avoid nested switches and make the code more modular and easier to read.
+//This way we can avoid nested switches and make the code easier to read.
 
 
 
@@ -26,20 +27,20 @@ using namespace std;
 
 void club::ClubMenu(){               //Outputs clubs options
     int choice;
-    string strChoice;
+    //string strChoice;
 
-    if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6") {
-        choice = stoi(strChoice);
-    } 
-    else {
-        choice = 0;
-        ai assistant;
-        assistant.usInput = strChoice;
-        //assistant.advChecker(choice);
-        //assistant.clbChecker(choice);
-        assistant.universalCheck(choice, assistant.advDictionary, 1);  //(choice, dictionary, value to assign if match)
-        assistant.universalCheck(choice, assistant.clbDictionary, 2);   
-    }
+    // if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6") {
+    //     choice = stoi(strChoice);
+    // } 
+    // else {
+    //     choice = 0;
+    //     ai assistant;
+    //     assistant.usInput = strChoice;
+    //     //assistant.advChecker(choice);
+    //     //assistant.clbChecker(choice);
+    //     assistant.universalCheck(choice, assistant.advDictionary, 1);  //(choice, dictionary, value to assign if match)
+    //     assistant.universalCheck(choice, assistant.clbDictionary, 2);   
+    // }
     
     cout<< "What would you like to know more about clubs?"<<endl;
     cout<<"1.Club hours and dates"<<endl;
@@ -81,6 +82,7 @@ void club::ClbHours(){  //outputs club hours
 }
 
 void club::ClbList(){
+    /*
     cout<<"Which club would you like to know about?"<<endl;
     cout<<"1. Accounting Club"<<endl;
     cout<<"2. Badminton Club"<<endl;
@@ -105,6 +107,56 @@ void club::ClbList(){
     cout<<"21. General list of Spring 2021 clubs"<<endl;
     cout<<"22. Return to club menu"<<endl;
     cout<<"23. Return to main menu"<<endl;
+    */
+    ifstream file;
+    file.open("features/Spring 2021 Club & SGA Information - Sheet1.csv");
+    string line;
+
+    
+
+    //getline(file,line);             //getline reads one line of strings (without getline it would read word until the first space)
+    //char coma = line.find(',');     //find() function is looking for specific character in string        
+
+    //string names = line.substr(0,coma);     //substring() creates a specific string from some value to some value, in my case from beginning until coma
+
+    //cout<< names <<endl;
+
+    int lineCounter = 1;
+   
+    //vector <string> nameStore = {""};
+    //int vecIndex = 0;
+
+    while(getline(file,line)){      //getline reads line by line
+        char coma = line.find(','); //line.find() searching for specific character
+        string names = line.substr(0,coma); //creates subline between 0 (beginning) and character that you're looking for
+        
+        cout<< lineCounter << ".";          //just numeric value at the beginnig of each club
+        cout << names <<endl;               
+        lineCounter++;
+    }
+    file.close();
+
+
+    file.open("features/Spring 2021 Club & SGA Information - Sheet1.csv");
+
+    int choice;
+
+    cout<< endl;
+    cout<<"What club are you looking for?: ";
+    getUserInput(choice);
+    
+
+    int curLine = 0;
+    while (!file.eof()){        //eof() - is checking if file reached the end
+        curLine++;              //counts lines so if users choice is same as counter it outputs the info and breaks
+        getline(file,line);
+        if (curLine == choice){
+            cout<<line<<endl;       
+        }
+    }
+    
+    file.close();
+
 } //TODO add more functions for each club
 
 void club::crtClub(){
@@ -115,7 +167,7 @@ void club::crtClub(){
 }
 
 void club::rgstrClub(){
-
+    cout<<"If you wish to register for a club, you can do so by checking out the list of clubs here: https://docs.google.com/spreadsheets/d/1W5W8U1Zpm2G4hv4EiAVlqu0IxXKw0Q6XkY_NO7sVUEU/edit?gid=0#gid=0 and contacting the club by email."<<endl;
 }
 void club::OSA(){       //outputs OSA contact information
     cout<<"You can contact OSA by calling 212-220-8000"<<endl;
@@ -137,18 +189,52 @@ void Finaid::finAid(){      //Can be used in reading from user output
 }
 
 void Finaid::FinaidMenu(){          //Outputs Finaid options
+    int choice;
     cout<<"1.Types of financial aid"<<endl;
     cout<<"2.Financial Aid office hours"<<endl;
     cout<<"3.How to contact the Financial Aid office"<<endl;
     cout<<"4.Return to main menu"<<endl;
+    getUserInput(choice);
+    switch (choice){
+        case 1:
+        tpsOfFinaid();
+        break;
+        case 2:
+        finAidOfficeHours();
+        break;
+        case 3:
+        finAidContact();
+        break;
+        case 4:
+        break;
+    }
 }
 
 void Finaid::tpsOfFinaid(){   //Types of financial aid from 1. FinaidMenu()
+    int choice; 
     cout<<"1.Grants"<<endl;
     cout<<"2.Loans"<<endl;
     cout<<"3.Scholarships"<<endl;
     cout<<"4.Return to Financial Assistance"<<endl;
-    cout<<"5.Return to the Main Menu"<<endl;   
+    cout<<"5.Return to the Main Menu"<<endl;
+
+    getUserInput(choice);
+    switch (choice){
+        case 1:
+        finGrants();
+        break;
+        case 2:
+        finLoans();
+        break;
+        case 3:
+        finScholarships();
+        break;
+        case 4:
+        //in progress
+        break;
+        case 5:
+        break;
+    }   
 }
 
 void Finaid::finGrants(){    //1. Grants from tpsOfFinaid()
@@ -194,10 +280,25 @@ void locationInf::location(){    //Can be used in reading from user output
 }
 
 void locationInf::LocationMenu(){        //Outputs Location options
+    int choice;
     cout<<"1.Fiterman hall"<<endl; 
     cout<<"2.Murray"<<endl;
     cout<<"3.Main campus"<<endl;
     cout<<"4.Return to main menu"<<endl;
+    getUserInput(choice);
+    switch (choice){
+        case 1:
+        locFiterman();
+        break;
+        case 2:
+        locMurray();
+        break;
+        case 3:
+        locMain();
+        break;
+        case 4:
+        break;
+    }
 }
 
 void locationInf::locFiterman(){

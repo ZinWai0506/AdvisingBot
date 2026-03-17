@@ -4,6 +4,8 @@
 using namespace std;
 
 
+
+
 class club{    //All information about clubs
     public:
     /*
