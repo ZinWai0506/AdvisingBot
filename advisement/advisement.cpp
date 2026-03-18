@@ -42,7 +42,7 @@ void advisement::CNT() {
     int questionChoice;
     int planChoice;
     int semesterChoice;
-    ofstream fout("output.txt", ios::app);
+    ofstream fout("AdvOutput.txt", ios::app);
     printHeader("Welcome to Chatbot Advising!");
 
     cout << "First let's start off by asking some important questions" << endl;
@@ -480,7 +480,7 @@ void advisement::CNT() {
                 divider(fout);
             }
 
-            
+
             else if (questionChoice == 3) {
                 int remainingCredits = 60 - (10 + 13 + 12 + 13 + credits);
                 printAndSave(fout, "You still need to take " + to_string(remainingCredits) + " credits to graduate.");

@@ -2,3 +2,12 @@ Question Choice: 1
 Plan Choice: 2
 Semester Choice: 2
 --------------------------
+>> 2
+>> 3
+>> 2
+>> 2
+>> 2
+Question Choice: 2
+Plan Choice: 2
+Semester Choice: 2
+--------------------------
