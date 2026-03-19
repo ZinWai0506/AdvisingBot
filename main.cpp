@@ -47,47 +47,61 @@ int main () {
         } 
         else {
             choice = 0;
-            ai assistant;
-            assistant.usInput = strChoice;
-            assistant.universalCheck(choice, assistant.advDictionary, 1);  //(choice, dictionary, value to assign if match)
-            assistant.universalCheck(choice, assistant.clbDictionary, 2);   
+            ai *assistant = new ai;
+            assistant->usInput = strChoice;
+            assistant->universalCheck(choice, assistant->advDictionary, 1);  //(choice, dictionary, value to assign if match)
+            assistant->universalCheck(choice, assistant->clbDictionary, 2);
+            assistant->universalCheck(choice, assistant->finDict, 3);
+            assistant->universalCheck(choice, assistant->locDict, 4);
+            assistant->universalCheck(choice, assistant->trnDict, 5);
+            delete assistant;
+            assistant = nullptr;
         }
 
         //main switch logic
         switch (choice) {
             // ---------- Advisement ----------
             case 1: {
-                advisement adv;
-                adv.CNT();
+                advisement *adv = new advisement;
+                adv->CNT();
+                delete adv;
+                adv = nullptr;
                 tempPause();
                 break;
             }
             // ------------- Clubs ------------
             case 2: {
-                club clb;
-                clb.ClubMenu();
+                club *clb = new club;
+                clb->ClubMenu();
+                delete clb;
+                clb = nullptr;
                 tempPause();
                 break;
             }
             // -------------- Financial Aid ---------------
             case 3: {
-                Finaid fin;
-                fin.finAid();
-                getUserInput(choice);
+                Finaid *fin = new Finaid;
+                fin->finAid();
+                delete fin;
+                fin = nullptr;
                 tempPause();
                 break;
             }
             // ------------ Campus Locations ------------
             case 4: {
-                locationInf loc;
-                loc.location();
+                locationInf *loc = new locationInf;
+                loc->location();
+                delete loc;
+                loc = nullptr;
                 tempPause();
                 break;
             }
             // ---------- Transfer Information ----------
             case 5: {
-                Transfer trn;
-                trn.transfer();
+                Transfer *trn = new Transfer;
+                trn->transfer();
+                delete trn;
+                trn = nullptr;
                 tempPause();
                 break;
             }

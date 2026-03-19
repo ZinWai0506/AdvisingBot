@@ -64,6 +64,7 @@ void club::ClubMenu(){               //Outputs clubs options
         crtClub();
         break;
         case 5:
+        rgstrClub();
         break;
         case 6:
         break;
@@ -319,6 +320,22 @@ void locationInf::locMain(){
 //----------------------Transfer info-------------
 
 void Transfer::transfer(){    //Otputs transfer information
-    cout<< "BMCC has articulation agreements with several four year colleges to";
+    cout<< "BMCC has articulation agreements with several four year colleges to"<<endl;
     cout<<" allow you to seamlessly continue your education there."<<endl;
+    cout<<endl;
+    cout<<"As a CNT student, common transfer destinations include:"<<endl;
+    cout<<"- NYC College of Technology (City Tech) - Computer Systems Technology"<<endl;
+    cout<<"- City College of New York (CCNY) - Computer Science"<<endl;
+    cout<<"- Baruch College - Computer Information Systems"<<endl;
+    cout<<"- John Jay College of Criminal Justice - Computer Science and Information Security"<<endl;
+    cout<<endl;
+    cout<<"How to prepare for transfer:"<<endl;
+    cout<<"- Maintain a GPA of 2.0 or higher (some schools require 2.5+)"<<endl;
+    cout<<"- Complete your Associate's degree before transferring"<<endl;
+    cout<<"- Meet with a transfer advisor at the BMCC Transfer Center"<<endl;
+    cout<<"- Apply through CUNYfirst for CUNY schools"<<endl;
+    cout<<endl;
+    cout<<"BMCC Transfer Center: Room S-348, 199 Chambers St."<<endl;
+    cout<<"Phone: (212) 220-8195"<<endl;
+    cout<<"Website: www.bmcc.cuny.edu/transfer"<<endl;
 }

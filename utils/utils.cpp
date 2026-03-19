@@ -110,7 +110,7 @@ void printMainMenu() {
 // just a temp function we dont have shit setup yet so im just having user press enter instead of actual inputs
 void tempPause() {
     cout << endl;
-    cout << "Press Enter to continue...";
+    cout << "Press Enter to return to main menu...";
     cin.ignore(numeric_limits<streamsize>::max(), '\n');
 }
 
