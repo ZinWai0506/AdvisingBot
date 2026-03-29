@@ -27,7 +27,7 @@ using namespace std;
 
 void club::ClubMenu(){               //Outputs clubs options
     int choice;
-    //string strChoice;
+    string strChoice;
 
     // if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6") {
     //     choice = stoi(strChoice);
