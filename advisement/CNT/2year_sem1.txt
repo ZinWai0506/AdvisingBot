@@ -1,0 +1,6 @@
+16
+ENG 101 English Composition
+MAT 150 Introduction to Statistics
+CSC 101 Principles in Information Technology and Computation
+ACC 122 Accounting Principles I
+BUS 104 Introduction to Business

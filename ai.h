@@ -2,8 +2,8 @@
 #include <vector>
 #include <iostream>
 #include <string>
-#include "advisement/advisement.h"
-#include "features/features.h"
+#include "advisement.h"
+#include "features.h"
 
 using namespace std;
 

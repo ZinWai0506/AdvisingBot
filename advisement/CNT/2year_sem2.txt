@@ -1,0 +1,6 @@
+16
+ENG 201 Introduction to Literature
+CIS 165 Introduction to Operating Systems
+CSC 110 Computer Programming I
+SPE 100 Fundamentals of Public Speaking
+Program Elective - GIS 101 Digital Earth / GIS 201 Introduction to Geographic Methods / CIS 359 Information Assurance / CIS 362 Cloud Computing / CIS 364 Mobile Device Programming / CIS 459 Ethical Hacking and System Defense / CIS 490 Introduction to Data Science

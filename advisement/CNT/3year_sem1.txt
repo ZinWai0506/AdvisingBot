@@ -1,0 +1,4 @@
+10
+ENG 100.5 Intensive English Composition
+MAT 150.5 Statistics with Algebra
+CSC 101 Principles in Information Technology and Computation

@@ -1,0 +1,5 @@
+13
+CIS 165 Introduction to Operating Systems
+CSC 110 Computer Programming I
+ACC 122 Accounting Principles I
+ENG 201 Introduction to Literature

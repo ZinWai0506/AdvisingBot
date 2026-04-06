@@ -1,0 +1,27 @@
+____Semester[1] (16 credits)____
+ENG 101 English Composition
+MAT 150 Introduction to Statistics
+CSC 101 Principles in Information Technology and Computation
+ACC 122 Accounting Principles I
+BUS 104 Introduction to Business
+---
+____Semester[2] (16 credits)____
+ENG 201 Introduction to Literature
+CIS 165 Introduction to Operating Systems
+CSC 110 Computer Programming I
+SPE 100 Fundamentals of Public Speaking
+Program Elective - GIS 101 Digital Earth / GIS 201 Introduction to Geographic Methods / CIS 359 Information Assurance / CIS 362 Cloud Computing / CIS 364 Mobile Device Programming / CIS 459 Ethical Hacking and System Defense / CIS 490 Introduction to Data Science
+---
+____Semester[3] (16 credits)____
+AST 110 General Astronomy
+CIS 255 Computer Software
+CIS 345 Telecommunication Network I
+Program Elective - GIS 101 Digital Earth / GIS 201 Introduction to Geographic Methods / CIS 359 Information Assurance / CIS 362 Cloud Computing / CIS 364 Mobile Device Programming / CIS 459 Ethical Hacking and System Defense / CIS 490 Introduction to Data Science
+World Cultures and Global Issues Elective
+---
+____Semester[4] (12 credits)____
+CIS 445 Telecommunication Network II
+CIS 455 Network Security
+CIS 440 Unix
+U.S. Experience in Its Diversity Elective
+---

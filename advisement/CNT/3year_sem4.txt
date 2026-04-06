@@ -1,0 +1,5 @@
+13
+CIS 445 Telecommunication Network II
+CIS 455 Network Security
+AST 110 General Astronomy
+Program Elective - GIS 101 Digital Earth / GIS 201 Introduction to Geographic Methods / CIS 359 Information Assurance / CIS 362 Cloud Computing / CIS 364 Mobile Device Programming / CIS 459 Ethical Hacking and System Defense / CIS 490 Introduction to Data Science
