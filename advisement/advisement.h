@@ -4,10 +4,8 @@ using namespace std;
 
 class advisement{
 public:
-    void printAndSave(ofstream &fout, string text);
-    void divider(ofstream &fout);
+    void divider();
     void degreeWorksCNT2Years();
     void CNT();
     void degreeWorksCNT3Years();
-    
 };
