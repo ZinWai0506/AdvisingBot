@@ -117,8 +117,7 @@ int main () {
                 break;
             }
             default: {
-                cout << "INVALID INPUT! TRY AGAIN" << endl;
-                tempPause();
+                InvalidInputChecker();
                 break;
             }
         }

@@ -12,6 +12,7 @@ void printDivider();
 void printHeader(string title);
 void printMainMenu();
 void tempPause();
+void InvalidInputChecker(); 
 
 void getUserInput(int &choice);
 void getUserInput(string &strInput);

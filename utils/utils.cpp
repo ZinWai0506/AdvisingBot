@@ -73,6 +73,12 @@ void printDivider() {
 }
 
 
+void InvalidInputChecker(){  
+    //If AI doesn't recognize some word, instead of crashing program, it tells user that something wrong
+    cout << "INVALID INPUT! TRY AGAIN" << endl;
+    tempPause();
+}
+
 /*
 
 devider printer, give it a string title for example "Pokemon"
