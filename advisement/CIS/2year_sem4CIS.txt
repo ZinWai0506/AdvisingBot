@@ -1,0 +1,6 @@
+15
+CIS 440 Unix
+CIS 485 Web Programming II
+CIS 495 Database System II
+XXX xxx Program Elective
+XXX xxx Elective

@@ -6,6 +6,7 @@ class advisement{
 public:
     void divider();
     void degreeWorksCNT2Years();
-    void CNT();
+    void majors();
     void degreeWorksCNT3Years();
+    void degreeWorksCIS2years();
 };

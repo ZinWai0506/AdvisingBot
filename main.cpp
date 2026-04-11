@@ -63,7 +63,7 @@ int main () {
             // ---------- Advisement ----------
             case 1: {
                 advisement *adv = new advisement;
-                adv->CNT();
+                adv->majors();
                 delete adv;
                 adv = nullptr;
                 tempPause();

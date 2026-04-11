@@ -1,0 +1,27 @@
+______Semester 1 (15 Credit)____
+ENG 101 English Composition
+BUS 104 Introduction to Business 
+CSC 101 Principles in Information Technology and Computation
+ACC 122 Accounting Principles I
+SPE 100 Fundamentals of Public Speaking
+---
+______Semester 2 (15 Credit)____
+ENG 201 Introduction to Literature
+CSC 110 Computer Programming I
+MAT 150 Introduction to Statistics
+AST 110 General Astronomy
+---
+______Semester 3 (15 Credit)____
+CSC 210 Computer Programming II
+CIS 345 Telecommunication Network I
+CIS 385 Web Programming I
+CIS 395 Database Systems I
+XXX xxx Program Elective
+---
+______Semester 4 (15 Credit)____
+CIS 440 Unix
+CIS 485 Web Programming II
+CIS 495 Database System II
+XXX xxx Program Elective
+XXX xxx Elective
+---

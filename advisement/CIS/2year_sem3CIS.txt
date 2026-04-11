@@ -1,0 +1,6 @@
+15
+CSC 210 Computer Programming II
+CIS 345 Telecommunication Network I
+CIS 385 Web Programming I
+CIS 395 Database Systems I
+XXX xxx Program Elective

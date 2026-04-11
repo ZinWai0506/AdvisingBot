@@ -10,7 +10,7 @@ void advisement::divider() {
     printDivider();
 }
 
-void advisement::CNT() {
+void advisement::majors() {
     int questionChoice;
     int majorChoice;    //User should choose major
     int planChoice;
@@ -31,6 +31,7 @@ void advisement::CNT() {
     cout << "Your major is:" << endl;
     cout << "1. CNT" << endl;
     cout << "2. GIS" << endl;
+    cout << "3. CIS" << endl;
     getUserInput(majorChoice);
     cout << endl;
 
@@ -39,7 +40,7 @@ void advisement::CNT() {
         return;
     }
 
-    if (majorChoice != 1) {
+    if (majorChoice != 1 && majorChoice != 3) {
         cout << "Invalid major selection. Returning to main menu." << endl;
         return;
     }
@@ -60,8 +61,8 @@ void advisement::CNT() {
         cout << "[4] Semester (4)" << endl;
 
         getUserInput(semesterChoice);
-
-        if (semesterChoice == 1) {
+//Jeffrey added major choices on every semester choice to prevent users from accessing wrong major's advisement info
+        if (semesterChoice == 1 && majorChoice == 1) {
             ifstream fin("advisement/CNT/2year_sem1.txt");      //READS from files
             string line;
             getline(fin, line);                                 //first line in each file is amount of credits per semester
@@ -105,7 +106,7 @@ void advisement::CNT() {
             }
         }
 
-        else if (semesterChoice == 2) {
+        else if (semesterChoice == 2 && majorChoice == 1) {
             ifstream fin("advisement/CNT/2year_sem2.txt");
             string line;
             getline(fin, line);
@@ -145,7 +146,7 @@ void advisement::CNT() {
             }
         }
 
-        else if (semesterChoice == 3) {
+        else if (semesterChoice == 3 && majorChoice == 1) {
             ifstream fin("advisement/CNT/2year_sem3.txt");
             string line;
             getline(fin, line);
@@ -185,7 +186,7 @@ void advisement::CNT() {
             }
         }
 
-        else if (semesterChoice == 4) {
+        else if (semesterChoice == 4 && majorChoice == 1) {
             ifstream fin("advisement/CNT/2year_sem4.txt");
             string line;
             getline(fin, line);
@@ -225,12 +226,179 @@ void advisement::CNT() {
             }
         }
 
+        else if (semesterChoice == 1 && majorChoice == 3) {
+            ifstream fin("advisement/CIS/2year_sem1CIS.txt");      
+            string line;
+            getline(fin, line);                                    
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 2 year plan for CIS, you should take 15 credits for your first semester." << endl;
+                cout << "For your 1st semester as a CIS student you should plan to take:" << endl;
+                cout << "**During your program you MUST take at least ONE Writing Intensive (WI) course" << endl;
+                cout << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 1st semester as a CIS student you should plan to take:" << endl;
+                cout << "**During your program you MUST take at least ONE Writing Intensive (WI) course" << endl;
+                cout << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 60 - credits;
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksCIS2years();
+                divider();
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 2 && majorChoice == 3) {
+            ifstream fin("advisement/CIS/2year_sem2CIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 2 year plan for CIS, you should take 15 credits for your second semester." << endl;
+                cout << "For your 2nd semester as a CIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 2nd semester as a CIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 60 - (15 + credits);
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksCIS2years();
+                divider();
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 3 && majorChoice == 3) {
+            ifstream fin("advisement/CIS/2year_sem3CIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 2 year plan for CIS, you should take 15 credits for your third semester." << endl;
+                cout << "For your 3rd semester as a CIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 3rd semester as a CIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 60 - (15 + 15 + credits);
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksCIS2years();
+                divider();
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 4 && majorChoice == 3) {
+            ifstream fin("advisement/CIS/2year_sem4CIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 2 year plan for CIS, you should take 15 credits for your fourth semester." << endl;
+                cout << "For your 4th semester as a CIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 4th semester as a CIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 60 - (15 + 15 + 15 + credits);
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksCIS2years();
+                divider();
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
         else {
             cout << "Invalid Input" << endl;
             divider();
         }
     }
-
+    //CIS does not have a 3 year plan.
+    else if (planChoice == 2 && majorChoice == 3){
+        cout << "CIS does not have a 3 year plan yet. Returning to main menu. " << endl;
+    }
     else if (planChoice == 2) {
         printHeader("3 Years Plan");
         cout << "You will be at BMCC for 5 semester." << endl;
@@ -242,7 +410,7 @@ void advisement::CNT() {
         cout << "[5] Semester (5)" << endl;
         getUserInput(semesterChoice);
 
-        if (semesterChoice == 1) {
+        if (semesterChoice == 1 && majorChoice == 1) {
             ifstream fin("advisement/CNT/3year_sem1.txt");
             string line;
             getline(fin, line);
@@ -284,7 +452,7 @@ void advisement::CNT() {
             }
         }
 
-        else if (semesterChoice == 2) {
+        else if (semesterChoice == 2 && majorChoice == 1) {
             ifstream fin("advisement/CNT/3year_sem2.txt");
             string line;
             getline(fin, line);
@@ -324,7 +492,7 @@ void advisement::CNT() {
             }
         }
 
-        else if (semesterChoice == 3) {
+        else if (semesterChoice == 3 && majorChoice == 1) {
             ifstream fin("advisement/CNT/3year_sem3.txt");
             string line;
             getline(fin, line);
@@ -364,7 +532,7 @@ void advisement::CNT() {
             }
         }
 
-        else if (semesterChoice == 4) {
+        else if (semesterChoice == 4 && majorChoice == 1) {
             ifstream fin("advisement/CNT/3year_sem4.txt");
             string line;
             getline(fin, line);
@@ -404,7 +572,7 @@ void advisement::CNT() {
             }
         }
 
-        else if (semesterChoice == 5) {
+        else if (semesterChoice == 5 && majorChoice == 1) {
             ifstream fin("advisement/CNT/3year_sem5.txt");
             string line;
             getline(fin, line);
@@ -486,4 +654,21 @@ void advisement::degreeWorksCNT3Years() {
         }
     }
     fin.close();
+}
+void advisement::degreeWorksCIS2years() {
+    ifstream fin("advisement/CIS/degreeworks_cis_2years.txt");
+    string line;
+    printHeader("2 Years Plan Degreeworks");
+
+    while (getline(fin, line)) {
+        if (line == "---") {
+            printDivider();
+        }
+        else {
+            cout << line << endl;
+
+        
+        }
+        
+    }
 }

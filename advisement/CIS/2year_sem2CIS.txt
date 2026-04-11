@@ -1,0 +1,5 @@
+15
+ENG 201 Introduction to Literature
+CSC 110 Computer Programming I
+MAT 150 Introduction to Statistics
+AST 110 General Astronomy

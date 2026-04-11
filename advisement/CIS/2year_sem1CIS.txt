@@ -1,0 +1,6 @@
+15
+ENG 101 English Composition
+BUS 104 Introduction to Business 
+CSC 101 Principles in Information Technology and Computation
+ACC 122 Accounting Principles I
+SPE 100 Fundamentals of Public Speaking
