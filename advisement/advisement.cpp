@@ -1100,14 +1100,14 @@ void advisement::degreeWorksGIS3years() {
 }
 
 
-string makeLower(string text) {
+string advisement::makeLower(string text) {
     for (int i = 0; i < text.length(); i++) {
         text[i] = tolower(text[i]);
     }
     return text;
 }
 
-int questionCheck(string input) {
+int advisement::questionCheck(string input) {
     input = makeLower(input);
 
     if (input == "1" || input == "credits" || input == "credit" || input == "how many credits" || input == "semester credits") {
@@ -1126,7 +1126,7 @@ int questionCheck(string input) {
     return -1;
 }
 
-int majorCheck(string input) {
+int advisement::majorCheck(string input) {
     input = makeLower(input);
 
     if (input == "1" || input == "cnt" || input == "computer network technology") {
@@ -1142,7 +1142,7 @@ int majorCheck(string input) {
     return -1;
 }
 
-int planCheck(string input) {
+int advisement::planCheck(string input) {
     input = makeLower(input);
 
     if (input == "1" || input == "2 year" || input == "2 years" || input == "2 year plan" || input == "two year" || input == "two year plan") {
@@ -1155,7 +1155,7 @@ int planCheck(string input) {
     return -1;
 }
 
-int semesterCheck(string input) {
+int advisement::semesterCheck(string input) {
     input = makeLower(input);
 
     if (input == "1" || input == "semester 1" || input == "first semester" || input == "sem 1") {

@@ -83,7 +83,7 @@ void ai::wordsIsolation(){      //Isolates each word and put them into vector is
     //int numOfChoice is actual number that you want to assign choise for
 
     wordsIsolation(); //puts each word into vector isoWords
-    /*for (string word: isoWords){
+    for (string word: isoWords){
         for (string keyword: dictionary){
             if(allLowerCase(word) == allLowerCase(keyword)){
                 choice = numOfChoice;
