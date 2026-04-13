@@ -26,8 +26,10 @@ using namespace std;
   
 
 void club::ClubMenu(){               //Outputs clubs options
-    int choice;
+    int choice = 0;
     string strChoice;
+    string input;
+    ai assistant;
 
     // if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6") {
     //     choice = stoi(strChoice);
@@ -49,7 +51,23 @@ void club::ClubMenu(){               //Outputs clubs options
     cout<<"4.How to create a club"<<endl;
     cout<<"5.How to register for a club"<<endl;
     cout<<"6.Return to main menu"<<endl;
-    getUserInput(choice);
+    getUserInput(input);
+    assistant.usInput = input;
+
+    vector<string> clubContact = {"2", "contact", "osa", "email", "phone"};
+    vector<string> clubList = {"3", "list", "clubs", "all clubs"};
+    vector<string> clubCreate = {"4", "create", "start club"};
+    vector<string> clubRegister = {"5", "register", "join"};
+    vector<string> clubBack = {"6", "back", "return", "menu"};
+    // AI keyword checks
+
+    assistant.universalCheck(choice, assistant.clbHrs, 1);
+    if (choice == 0) assistant.universalCheck(choice, clubContact, 2);
+    if (choice == 0) assistant.universalCheck(choice, clubList, 3);
+    if (choice == 0) assistant.universalCheck(choice, clubCreate, 4);
+    if (choice == 0) assistant.universalCheck(choice, clubRegister, 5);
+    if (choice == 0) assistant.universalCheck(choice, clubBack, 6);
+
     switch (choice){
         case 1:
         ClbHours();
@@ -190,12 +208,19 @@ void Finaid::finAid(){      //Can be used in reading from user output
 }
 
 void Finaid::FinaidMenu(){          //Outputs Finaid options
-    int choice;
+    int choice = 0;
+    string input;
+    ai assistant;
     cout<<"1.Types of financial aid"<<endl;
     cout<<"2.Financial Aid office hours"<<endl;
     cout<<"3.How to contact the Financial Aid office"<<endl;
     cout<<"4.Return to main menu"<<endl;
-    getUserInput(choice);
+    getUserInput(input);
+    assistant.usInput = input;
+    assistant.universalCheck(choice, vector<string>{"1","types","aid types","financial aid types"}, 1);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"2","hours","office hours"}, 2);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"3","contact","email","phone"}, 3);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"4","back","return"}, 4);
     switch (choice){
         case 1:
         tpsOfFinaid();
@@ -212,14 +237,23 @@ void Finaid::FinaidMenu(){          //Outputs Finaid options
 }
 
 void Finaid::tpsOfFinaid(){   //Types of financial aid from 1. FinaidMenu()
-    int choice; 
+    int choice = 0; 
+    string input ;
+    ai assistant;
     cout<<"1.Grants"<<endl;
     cout<<"2.Loans"<<endl;
     cout<<"3.Scholarships"<<endl;
     cout<<"4.Return to Financial Assistance"<<endl;
     cout<<"5.Return to the Main Menu"<<endl;
 
-    getUserInput(choice);
+    getUserInput(input);
+    assistant.usInput = input;
+
+    assistant.universalCheck(choice, vector<string>{"1","grants"}, 1);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"2","loans"}, 2);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"3","scholarships"}, 3);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"4","back"}, 4);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"5","main menu","return"}, 5);
     switch (choice){
         case 1:
         finGrants();
@@ -281,12 +315,19 @@ void locationInf::location(){    //Can be used in reading from user output
 }
 
 void locationInf::LocationMenu(){        //Outputs Location options
-    int choice;
+    int choice = 0;
+    string input;
+    ai assistant;
+
     cout<<"1.Fiterman hall"<<endl; 
     cout<<"2.Murray"<<endl;
     cout<<"3.Main campus"<<endl;
     cout<<"4.Return to main menu"<<endl;
-    getUserInput(choice);
+    getUserInput(input);
+    assistant.universalCheck(choice, vector<string>{"1","fiterman"}, 1);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"2","murray"}, 2);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"3","main","campus"}, 3);
+    if (choice == 0) assistant.universalCheck(choice, vector<string>{"4","back","return"}, 4);
     switch (choice){
         case 1:
         locFiterman();
