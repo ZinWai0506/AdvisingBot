@@ -1,6 +1,6 @@
 #pragma once
 #include <iostream>
-#include "utils.h" // top put this here so my utils work in features.cpp
+#include "../utils/utils.h" // top put this here so my utils work in features.cpp
 using namespace std;
 
 

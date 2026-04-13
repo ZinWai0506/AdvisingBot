@@ -20,9 +20,9 @@ pointer
 */
 
 #include <iostream>
-#include "utils.h"
-#include "features.h"
-#include "advisement.h"
+#include "utils/utils.h"
+#include "features/features.h"
+#include "advisement/advisement.h"
 #include "ai.h"
 using namespace std;
 
