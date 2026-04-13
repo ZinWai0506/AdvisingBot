@@ -15,12 +15,11 @@ void ai::wordsIsolation(){      //Isolates each word and put them into vector is
     for(char i: usInput){
         if(!isspace(i)){
             current += i;
-        }
-        else {
-            if(!current.empty()){
+        }/////
+        else if(!current.empty()){
                 isoWords.push_back(current);
                 current = "";
-            }
+            
         }
     }
     if(!current.empty()){
@@ -75,20 +74,28 @@ void ai::wordsIsolation(){      //Isolates each word and put them into vector is
 //for example Checker(choice, clbDictionary, number such as choice = number)
 // is gonna compare each word with only words from clbDictionary
       
-void ai::universalCheck(int &choice, vector <string> dictionary, int numOfChoice){ 
+void ai::universalCheck(int &choice,const vector <string> &dictionary, int numOfChoice){ 
     //int &choice is your actual choice as string or number
     //vector <string> dictionary it's a dictionary that you want to use
     //int numOfChoice is actual number that you want to assign choise for
 
     wordsIsolation(); //puts each word into vector isoWords
-    for (string word: isoWords){
+    /*for (string word: isoWords){
         for (string keyword: dictionary){
             if(allLowerCase(word) == allLowerCase(keyword)){
                 choice = numOfChoice;
             }
         }
+    }*/
+    for (const string& word : isoWords) {
+        string lowerWord = allLowerCase(word);
+        for (const string& keyword : dictionary) {
+            if (lowerWord == allLowerCase(keyword)) {
+                choice = numOfChoice;
+                return; // Stop searching immediately
+            }
+        }
     }
-
-    isoWords.clear();
+    //isoWords.clear();
 
 }

@@ -34,6 +34,8 @@ int main () {
 
     //loops runs untill currentlyRunning is set to flase
     while (currentlyRunning) {
+        choice =0; //resets choice every loop, so if user input is not vilid, it will not run any of the cases and will ask for input again 
+        strChoice = "";
         clearScreen();
 
         bmccLogo();
@@ -46,16 +48,21 @@ int main () {
             choice = stoi(strChoice);
         } 
         else {
-            choice = 0;
+            //choice = 0;
             ai *assistant = new ai;
             assistant->usInput = strChoice;
             assistant->universalCheck(choice, assistant->advDictionary, 1);  //(choice, dictionary, value to assign if match)
-            assistant->universalCheck(choice, assistant->clbDictionary, 2);
+            /*assistant->universalCheck(choice, assistant->clbDictionary, 2);
             assistant->universalCheck(choice, assistant->finDict, 3);
             assistant->universalCheck(choice, assistant->locDict, 4);
             assistant->universalCheck(choice, assistant->trnDict, 5);
             delete assistant;
-            assistant = nullptr;
+            assistant = nullptr;*/
+            if (choice == 0) assistant->universalCheck(choice, assistant->clbDictionary, 2);
+            if (choice == 0) assistant->universalCheck(choice, assistant->finDict, 3);
+            if (choice == 0) assistant->universalCheck(choice, assistant->locDict, 4);
+            if (choice == 0) assistant->universalCheck(choice, assistant->trnDict, 5);
+
         }
 
         //main switch logic

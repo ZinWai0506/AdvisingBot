@@ -14,7 +14,7 @@ class ai{
     
     string usInput;        //Actual user input 
 
-    vector <string> isoWords = {""};  //vector if isolated words from user input
+    vector <string> isoWords ;  //vector if isolated words from user input
 
     //dictionaries of keywords
     vector <string> advDictionary = {"Advice","Advicer","Advisement","Advisor","Advise","Classes","Credits","Semester","Schedule","Courses","Degree"};//main advisment menu
@@ -27,7 +27,7 @@ class ai{
     vector <string> trnDict = {"Transfer","Transferring","Bachelor","University","Four-year"}; //transfer menu
      
     
-    void universalCheck(int&,vector <string>,int);
+    void universalCheck(int&,const vector <string> &,int);
     
     void wordsIsolation();
 
