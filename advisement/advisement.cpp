@@ -3,7 +3,7 @@
 #include <fstream>
 #include "advisement.h"
 #include "../utils/utils.h"
-#include "ai.h"
+#include "../ai.h"
 using namespace std;
 
 void advisement::divider() {

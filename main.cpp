@@ -2,9 +2,9 @@
 github link: https://github.com/tomgcs/CSC211HGroupProjectCNT
  ---------- code to run program ----------
 macOS/windows terminal:
-g++ -I features -I advisement -I utils main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp ai.cpp -o main && ./main
 
-Windows PowerShell:
+
+Windows PowerShell:g++ -I features -I advisement -I utils main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp ai.cpp -o main && ./main
 g++ -I features -I advisement -I utils main.cpp features/features.cpp advisement/advisement.cpp utils/utils.cpp ai.cpp -o main.exe; if ($?) { ./main.exe }
 
 code for tom's windows envirement only:
