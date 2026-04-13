@@ -3,7 +3,7 @@
 #include <fstream>
 #include "advisement.h"
 #include "../utils/utils.h"
-#include <cctype>
+#include "ai.h"
 using namespace std;
 
 void advisement::divider() {
@@ -11,11 +11,12 @@ void advisement::divider() {
 }
 
 void advisement::majors() {
-    int questionChoice;
-    int majorChoice;    //User should choose major
-    int planChoice;
-    int semesterChoice;
+    int questionChoice = 0;
+    int majorChoice = 0;    //User should choose major
+    int planChoice = 0;
+    int semesterChoice = 0;
     string input;
+    ai assistant;
     printHeader("Welcome to Chatbot Advising!");
 
     cout << "First let's start off by asking some important questions" << endl;
@@ -27,7 +28,11 @@ void advisement::majors() {
     cout << "3. How many credits do I still need to take?" << endl;
     cout << "4. DegreeWorks." << endl;
     getUserInput(input);
-    questionChoice = questionCheck(input);
+    assistant.usInput = input;
+    assistant.universalCheck(questionChoice, assistant.advQuestionCredits, 1);
+    if (questionChoice == 0) assistant.universalCheck(questionChoice, assistant.advQuestionClasses, 2);
+    if (questionChoice == 0) assistant.universalCheck(questionChoice, assistant.advQuestionRemaining, 3);
+    if (questionChoice == 0) assistant.universalCheck(questionChoice, assistant.advQuestionDegreeWorks, 4);
     cout << endl;
 
     cout << "Your major is:" << endl;
@@ -35,7 +40,10 @@ void advisement::majors() {
     cout << "2. GIS" << endl;
     cout << "3. CIS" << endl;
     getUserInput(input);
-    majorChoice = majorCheck(input);
+    assistant.usInput = input;
+    assistant.universalCheck(majorChoice, assistant.advMajorCNT, 1);
+    if (majorChoice == 0) assistant.universalCheck(majorChoice, assistant.advMajorGIS, 2);
+    if (majorChoice == 0) assistant.universalCheck(majorChoice, assistant.advMajorCIS, 3);
     cout << endl;
 
     if (majorChoice != 1 && majorChoice != 2 && majorChoice != 3) {
@@ -48,7 +56,9 @@ void advisement::majors() {
     cout << "[2] 3 year plan" << endl;
 
     getUserInput(input);
-    planChoice = planCheck(input);
+    assistant.usInput = input;
+    assistant.universalCheck(planChoice, assistant.advPlan2Year, 1);
+    if (planChoice == 0) assistant.universalCheck(planChoice, assistant.advPlan3Year, 2);
 
     // DegreeWorks does not require a semester selection.
     if (questionChoice == 4) {
@@ -93,7 +103,11 @@ void advisement::majors() {
         cout << "[4] Semester (4)" << endl;
 
         getUserInput(input);
-        semesterChoice = semesterCheck(input);
+        assistant.usInput = input;
+        assistant.universalCheck(semesterChoice, assistant.advSemester1, 1);
+        if (semesterChoice == 0) assistant.universalCheck(semesterChoice, assistant.advSemester2, 2);
+        if (semesterChoice == 0) assistant.universalCheck(semesterChoice, assistant.advSemester3, 3);
+        if (semesterChoice == 0) assistant.universalCheck(semesterChoice, assistant.advSemester4, 4);
 //Jeffrey added major choices on every semester choice to prevent users from accessing wrong major's advisement info
         if (semesterChoice == 1 && majorChoice == 1) {
             ifstream fin("advisement/CNT/2year_sem1.txt");      //READS from files
@@ -602,7 +616,11 @@ void advisement::majors() {
         cout << "[4] Semester (4)" << endl;
         cout << "[5] Semester (5)" << endl;
         getUserInput(input);
-        semesterChoice = semesterCheck(input);
+        assistant.usInput = input;
+        assistant.universalCheck(semesterChoice, assistant.advSemester1, 1);
+        if (semesterChoice == 0) assistant.universalCheck(semesterChoice, assistant.advSemester2, 2);
+        if (semesterChoice == 0) assistant.universalCheck(semesterChoice, assistant.advSemester3, 3);
+        if (semesterChoice == 0) assistant.universalCheck(semesterChoice, assistant.advSemester4, 4);
 
         if (semesterChoice == 1 && majorChoice == 1) {
             ifstream fin("advisement/CNT/3year_sem1.txt");
@@ -1100,79 +1118,3 @@ void advisement::degreeWorksGIS3years() {
 }
 
 
-string advisement::makeLower(string text) {
-    for (int i = 0; i < text.length(); i++) {
-        text[i] = tolower(text[i]);
-    }
-    return text;
-}
-
-int advisement::questionCheck(string input) {
-    input = makeLower(input);
-
-    if (input == "1" || input == "credits" || input == "credit" || input == "how many credits" || input == "semester credits") {
-        return 1;
-    }
-    else if (input == "2" || input == "classes" || input == "class" || input == "courses" || input == "what classes") {
-        return 2;
-    }
-    else if (input == "3" || input == "remaining credits" || input == "credits left" || input == "still need" || input == "how many credits do i still need") {
-        return 3;
-    }
-    else if (input == "4" || input == "degreeworks" || input == "degree works" || input == "degree work") {
-        return 4;
-    }
-
-    return -1;
-}
-
-int advisement::majorCheck(string input) {
-    input = makeLower(input);
-
-    if (input == "1" || input == "cnt" || input == "computer network technology") {
-        return 1;
-    }
-    else if (input == "2" || input == "gis" || input == "geographic information science") {
-        return 2;
-    }
-    else if (input == "3" || input == "cis" || input == "computer information systems") {
-        return 3;
-    }
-
-    return -1;
-}
-
-int advisement::planCheck(string input) {
-    input = makeLower(input);
-
-    if (input == "1" || input == "2 year" || input == "2 years" || input == "2 year plan" || input == "two year" || input == "two year plan") {
-        return 1;
-    }
-    else if (input == "2" || input == "3 year" || input == "3 years" || input == "3 year plan" || input == "three year" || input == "three year plan") {
-        return 2;
-    }
-
-    return -1;
-}
-
-int advisement::semesterCheck(string input) {
-    input = makeLower(input);
-
-    if (input == "1" || input == "semester 1" || input == "first semester" || input == "sem 1") {
-        return 1;
-    }
-    else if (input == "2" || input == "semester 2" || input == "second semester" || input == "sem 2") {
-        return 2;
-    }
-    else if (input == "3" || input == "semester 3" || input == "third semester" || input == "sem 3") {
-        return 3;
-    }
-    else if (input == "4" || input == "semester 4" || input == "fourth semester" || input == "sem 4") {
-        return 4;
-    }
-    else if (input == "5" || input == "semester 5" || input == "fifth semester" || input == "sem 5") {
-        return 5;
-    }
-
-    return -1;
-}
