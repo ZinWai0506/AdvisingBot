@@ -13,12 +13,10 @@ void ai::wordsIsolation(){      //Isolates each word and put them into vector is
     isoWords.clear();
     string current = "";
     for(char i: usInput){
-        /*if(!isspace(i)){
+        if(!isspace(i)){
             current += i;
-        }*/////
-        if (isalnum(i)) {
-            current += tolower(i);
         }
+        
         else if(!current.empty()){
                 isoWords.push_back(current);
                 current = "";
@@ -103,24 +101,35 @@ void ai::wordsIsolation(){      //Isolates each word and put them into vector is
     //isoWords.clear();
 
 }*/
-void ai::universalCheck(int &choice, const vector<string> &dictionary, int numOfChoice) {
-    string lowerInput = allLowerCase(usInput);
+void ai::universalCheck(int &choice, const vector<string> &dictionary, int numOfChoice) 
+    //int &choice is your actual choice as string or number
+    //vector <string> dictionary it's a dictionary that you want to use
+    //int numOfChoice is actual number that you want to assign choise for
+{
+    string lowerInput = allLowerCase(usInput);// Convert the entire user input to lowercase for case-insensitive comparison
 
     // Full input or phrase match
     for (const string& keyword : dictionary) {
-        string lowerKeyword = allLowerCase(keyword);
+        string lowerKeyword = allLowerCase(keyword); // Convert the current keyword to lowercase
 
-        if (lowerInput == lowerKeyword || lowerInput.find(lowerKeyword) != string::npos) {
-            choice = numOfChoice;
-            return;
+        if (lowerInput == lowerKeyword || lowerInput.find(lowerKeyword) != string::npos) 
+        // Check TWO conditions:
+        // 1. Exact match (user typed exactly the keyword)
+        // 2. Keyword exists somewhere inside the user sentence
+        {
+            choice = numOfChoice;   // If match found, assign the corresponding menu number
+            return;// Stop checking further (we already found a match)
         }
     }
 
     // Single word match
-    wordsIsolation();
-    for (const string& word : isoWords) {
-        for (const string& keyword : dictionary) {
-            if (word == allLowerCase(keyword)) {
+    wordsIsolation();// Loop through each isolated word from user input
+
+    for (const string& word : isoWords) // Loop through each isolated word from user input
+
+    {
+        for (const string& keyword : dictionary) {// Loop through each keyword again
+            if (word == allLowerCase(keyword)) {  // Compare single word with keyword (case-insensitive)
                 choice = numOfChoice;
                 return;
             }
