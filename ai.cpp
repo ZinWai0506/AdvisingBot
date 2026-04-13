@@ -13,9 +13,12 @@ void ai::wordsIsolation(){      //Isolates each word and put them into vector is
     isoWords.clear();
     string current = "";
     for(char i: usInput){
-        if(!isspace(i)){
+        /*if(!isspace(i)){
             current += i;
-        }/////
+        }*/////
+        if (isalnum(i)) {
+            current += tolower(i);
+        }
         else if(!current.empty()){
                 isoWords.push_back(current);
                 current = "";
@@ -74,7 +77,7 @@ void ai::wordsIsolation(){      //Isolates each word and put them into vector is
 //for example Checker(choice, clbDictionary, number such as choice = number)
 // is gonna compare each word with only words from clbDictionary
       
-void ai::universalCheck(int &choice,const vector <string> &dictionary, int numOfChoice){ 
+/*void ai::universalCheck(int &choice,const vector <string> &dictionary, int numOfChoice){ 
     //int &choice is your actual choice as string or number
     //vector <string> dictionary it's a dictionary that you want to use
     //int numOfChoice is actual number that you want to assign choise for
@@ -86,7 +89,7 @@ void ai::universalCheck(int &choice,const vector <string> &dictionary, int numOf
                 choice = numOfChoice;
             }
         }
-    }*/
+    }
     for (const string& word : isoWords) {
         string lowerWord = allLowerCase(word);
         for (const string& keyword : dictionary) {
@@ -96,6 +99,31 @@ void ai::universalCheck(int &choice,const vector <string> &dictionary, int numOf
             }
         }
     }
+
     //isoWords.clear();
 
+}*/
+void ai::universalCheck(int &choice, const vector<string> &dictionary, int numOfChoice) {
+    string lowerInput = allLowerCase(usInput);
+
+    // Full input or phrase match
+    for (const string& keyword : dictionary) {
+        string lowerKeyword = allLowerCase(keyword);
+
+        if (lowerInput == lowerKeyword || lowerInput.find(lowerKeyword) != string::npos) {
+            choice = numOfChoice;
+            return;
+        }
+    }
+
+    // Single word match
+    wordsIsolation();
+    for (const string& word : isoWords) {
+        for (const string& keyword : dictionary) {
+            if (word == allLowerCase(keyword)) {
+                choice = numOfChoice;
+                return;
+            }
+        }
+    }
 }

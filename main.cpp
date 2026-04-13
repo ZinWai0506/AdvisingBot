@@ -56,12 +56,13 @@ int main () {
             assistant->universalCheck(choice, assistant->finDict, 3);
             assistant->universalCheck(choice, assistant->locDict, 4);
             assistant->universalCheck(choice, assistant->trnDict, 5);
-            delete assistant;
-            assistant = nullptr;*/
+            */
             if (choice == 0) assistant->universalCheck(choice, assistant->clbDictionary, 2);
             if (choice == 0) assistant->universalCheck(choice, assistant->finDict, 3);
             if (choice == 0) assistant->universalCheck(choice, assistant->locDict, 4);
             if (choice == 0) assistant->universalCheck(choice, assistant->trnDict, 5);
+            delete assistant;
+            assistant = nullptr;
 
         }
 
