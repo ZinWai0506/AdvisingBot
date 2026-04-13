@@ -9,4 +9,6 @@ public:
     void majors();
     void degreeWorksCNT3Years();
     void degreeWorksCIS2years();
+    void degreeWorksGIS2years();
+    void degreeWorksGIS3years();
 };

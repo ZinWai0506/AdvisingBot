@@ -1,0 +1,6 @@
+17
+ENG 101 English Composition
+CSC 101 Principles in Information Technology and Computation
+MAT 206.5 Intermediate Algebra and Precalculus
+GLY 210 Geology I
+GEO 100 Introduction to Human Geography

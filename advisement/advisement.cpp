@@ -35,12 +35,7 @@ void advisement::majors() {
     getUserInput(majorChoice);
     cout << endl;
 
-    if (majorChoice == 2) {
-        cout << "GIS advisement is not available yet. Returning to main menu." << endl;
-        return;
-    }
-
-    if (majorChoice != 1 && majorChoice != 3) {
+    if (majorChoice != 1 && majorChoice != 2 && majorChoice != 3) {
         cout << "Invalid major selection. Returning to main menu." << endl;
         return;
     }
@@ -50,6 +45,39 @@ void advisement::majors() {
     cout << "[2] 3 year plan" << endl;
 
     getUserInput(planChoice);
+
+    // DegreeWorks does not require a semester selection.
+    if (questionChoice == 4) {
+        if (planChoice == 1 && majorChoice == 1) {
+            degreeWorksCNT2Years();
+            return;
+        }
+        else if (planChoice == 1 && majorChoice == 2) {
+            degreeWorksGIS2years();
+            return;
+        }
+        else if (planChoice == 1 && majorChoice == 3) {
+            degreeWorksCIS2years();
+            return;
+        }
+        else if (planChoice == 2 && majorChoice == 1) {
+            degreeWorksCNT3Years();
+            return;
+        }
+        else if (planChoice == 2 && majorChoice == 2) {
+            degreeWorksGIS3years();
+            return;
+        }
+        else if (planChoice == 2 && majorChoice == 3) {
+            cout << "CIS does not have a 3 year plan yet. Returning to main menu. " << endl;
+            return;
+        }
+        else {
+            cout << "Invalid Input" << endl;
+            divider();
+            return;
+        }
+    }
 
     if (planChoice == 1) {
         printHeader("2 Years Plan");
@@ -92,7 +120,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - credits;
+                int remainingCredits = 60;
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -132,7 +160,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (16 + credits);
+                int remainingCredits = 60 - 16;
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -172,7 +200,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (16 + 16 + credits);
+                int remainingCredits = 60 - (16 + 16);
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -212,7 +240,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (16 + 16 + 16 + credits);
+                int remainingCredits = 60 - (16 + 16 + 16);
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -256,7 +284,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - credits;
+                int remainingCredits = 60;
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -296,7 +324,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (15 + credits);
+                int remainingCredits = 60 - 15;
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -336,7 +364,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (15 + 15 + credits);
+                int remainingCredits = 60 - (15 + 15);
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -376,12 +404,172 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (15 + 15 + 15 + credits);
+                int remainingCredits = 60 - (15 + 15 + 15);
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
             else if (questionChoice == 4) {
                 degreeWorksCIS2years();
+                divider();
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 1 && majorChoice == 2) {
+            ifstream fin("advisement/GIS/2year_sem1GIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 2 year plan for GIS, you should take 17 credits for your first semester." << endl;
+                cout << "For your 1st semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 1st semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 62;
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksGIS2years();
+                divider();
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 2 && majorChoice == 2) {
+            ifstream fin("advisement/GIS/2year_sem2GIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 2 year plan for GIS, you should take 15 credits for your second semester." << endl;
+                cout << "For your 2nd semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 2nd semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 62 - 17;
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksGIS2years();
+                divider();
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 3 && majorChoice == 2) {
+            ifstream fin("advisement/GIS/2year_sem3GIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 2 year plan for GIS, you should take 15 credits for your third semester." << endl;
+                cout << "For your 3rd semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 3rd semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 62 - (17 + 15);
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksGIS2years();
+                divider();
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 4 && majorChoice == 2) {
+            ifstream fin("advisement/GIS/2year_sem4GIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 2 year plan for GIS, you should take 15 credits for your fourth semester." << endl;
+                cout << "For your 4th semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 4th semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 62 - (17 + 15 + 15);
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksGIS2years();
                 divider();
             }
             else {
@@ -438,7 +626,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - credits;
+                int remainingCredits = 60;
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -478,7 +666,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (10 + credits);
+                int remainingCredits = 60 - 10;
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -518,7 +706,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (10 + 13 + credits);
+                int remainingCredits = 60 - (10 + 13);
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -558,7 +746,7 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (10 + 13 + 12 + credits);
+                int remainingCredits = 60 - (10 + 13 + 12);
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
@@ -598,12 +786,212 @@ void advisement::majors() {
                 divider();
             }
             else if (questionChoice == 3) {
-                int remainingCredits = 60 - (10 + 13 + 12 + 13 + credits);
+                int remainingCredits = 60 - (10 + 13 + 12 + 13);
                 cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
                 divider();
             }
             else if (questionChoice == 4) {
                 degreeWorksCNT3Years();
+                return;
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 1 && majorChoice == 2) {
+            ifstream fin("advisement/GIS/3year_sem1GIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 3 year plan for GIS, you should take 10 credits for your first semester." << endl;
+                cout << "For your 1st semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 1st semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 62;
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksGIS3years();
+                return;
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 2 && majorChoice == 2) {
+            ifstream fin("advisement/GIS/3year_sem2GIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 3 year plan for GIS, you should take 14 credits for your second semester." << endl;
+                cout << "For your 2nd semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 2nd semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 62 - 10;
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksGIS3years();
+                return;
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 3 && majorChoice == 2) {
+            ifstream fin("advisement/GIS/3year_sem3GIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 3 year plan for GIS, you should take 13 credits for your third semester." << endl;
+                cout << "For your 3rd semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 3rd semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 62 - (10 + 14);
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksGIS3years();
+                return;
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 4 && majorChoice == 2) {
+            ifstream fin("advisement/GIS/3year_sem4GIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 3 year plan for GIS, you should take 13 credits for your fourth semester." << endl;
+                cout << "For your 4th semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 4th semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 62 - (10 + 14 + 13);
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksGIS3years();
+                return;
+            }
+            else {
+                cout << "Invalid Input" << endl;
+                divider();
+            }
+        }
+
+        else if (semesterChoice == 5 && majorChoice == 2) {
+            ifstream fin("advisement/GIS/3year_sem5GIS.txt");
+            string line;
+            getline(fin, line);
+            int credits = stoi(line);
+
+            if (questionChoice == 1) {
+                cout << "Following a 3 year plan for GIS, you should take 12 credits for your fifth semester." << endl;
+                cout << "For your 5th semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 2) {
+                cout << "For your 5th semester as a GIS student you should plan to take:" << endl;
+
+                while (getline(fin, line)) {
+                    cout << "- " << line << endl;
+                }
+
+                divider();
+            }
+            else if (questionChoice == 3) {
+                int remainingCredits = 62 - (10 + 14 + 13 + 13);
+                cout << "You still need to take " << remainingCredits << " credits to graduate." << endl;
+                divider();
+            }
+            else if (questionChoice == 4) {
+                degreeWorksGIS3years();
                 return;
             }
             else {
@@ -671,4 +1059,36 @@ void advisement::degreeWorksCIS2years() {
         }
         
     }
+}
+
+void advisement::degreeWorksGIS2years() {
+    ifstream fin("advisement/GIS/degreeworks_gis_2years.txt");
+    string line;
+    printHeader("2 Years Plan Degreeworks");
+
+    while (getline(fin, line)) {
+        if (line == "---") {
+            printDivider();
+        }
+        else {
+            cout << line << endl;
+        }
+    }
+    fin.close();
+}
+
+void advisement::degreeWorksGIS3years() {
+    ifstream fin("advisement/GIS/degreeworks_gis_3years.txt");
+    string line;
+    printHeader("3 Years Plan Degreeworks");
+
+    while (getline(fin, line)) {
+        if (line == "---") {
+            printDivider();
+        }
+        else {
+            cout << line << endl;
+        }
+    }
+    fin.close();
 }

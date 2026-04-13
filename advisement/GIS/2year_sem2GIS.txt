@@ -1,0 +1,5 @@
+15
+CSC 110 Computer Programming I
+ENG 201 Introduction to Literature
+GIS 201 Introduction to Geographic Methods
+MAT 209 Statistics

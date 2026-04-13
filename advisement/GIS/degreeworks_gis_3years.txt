@@ -1,0 +1,32 @@
+Geographic Information Science (GIS) - 62 Credits
+---
+3 Year Plan / 5 Semesters
+---
+Semester 1 (10 Credits)
+ENG 101 English Composition
+CSC 101 Principles in Information Technology and Computation
+MAT 206.5 Intermediate Algebra and Precalculus
+---
+Semester 2 (14 Credits)
+CSC 110 Computer Programming I
+ENG 201 Introduction to Literature
+GEO 100 Introduction to Human Geography
+GLY 210 Geology I
+---
+Semester 3 (13 Credits)
+GIS 201 Introduction to Geographic Methods
+GEO 226 Environmental Conservation-Resource Management
+CIS 395 Database Systems I
+SPE 100 Fundamentals of Public Speaking
+---
+Semester 4 (13 Credits)
+MAT 209 Statistics
+GIS 261 Introduction to Geographic Information Science
+GEO 241 Population Geography
+XXX xxx Individual & Society
+---
+Semester 5 (12 Credits)
+GIS 361 Advanced Geographic Information Science
+AFL 161 Health Problems in the Urban Community
+XXX xxx U.S. Experience in Its Diversity
+XXX xxx Creative Expression

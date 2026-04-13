@@ -1,0 +1,5 @@
+14
+CSC 110 Computer Programming I
+ENG 201 Introduction to Literature
+GEO 100 Introduction to Human Geography
+GLY 210 Geology I

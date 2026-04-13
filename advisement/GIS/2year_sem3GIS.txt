@@ -1,0 +1,6 @@
+15
+CIS 395 Database Systems I
+GEO 226 Environmental Conservation-Resource Management
+GIS 261 Introduction to Geographic Information Science
+AFL 161 Health Problems in the Urban Community
+SPE 100 Fundamentals of Public Speaking

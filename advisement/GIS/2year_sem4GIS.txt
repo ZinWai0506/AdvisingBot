@@ -1,0 +1,5 @@
+15
+CIS 445 Telecommunication Network II
+CIS 455 Network Security
+CIS 440 Unix
+XXX xxx Elective

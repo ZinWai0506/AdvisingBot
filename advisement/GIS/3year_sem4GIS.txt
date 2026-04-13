@@ -1,0 +1,5 @@
+13
+MAT 209 Statistics
+GIS 261 Introduction to Geographic Information Science
+GEO 241 Population Geography
+XXX xxx Individual & Society
