@@ -1,0 +1,4 @@
+10
+ENG 100.5 Intensive English Composition
+MAT 206.5 Intermediate Algebra and Precalculus
+CSC 101 Principles in Information Technology and Computation

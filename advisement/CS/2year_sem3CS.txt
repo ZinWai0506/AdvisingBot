@@ -1,0 +1,6 @@
+18
+PHY 215 University Physics
+MAT 302 Analytic Geometry and Calculus II
+CSC 211 Advanced Programming Techniques
+CSC 231 Discrete Structures and Applications to Computer Science
+XXX xxx Program Elective

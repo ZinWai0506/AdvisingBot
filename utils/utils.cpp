@@ -133,6 +133,12 @@ TO USE CALL: int choice = getUserInput(1, 6);
 void getUserInput(int &choice) {
     cout << ">> ";
     cin >> choice;
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(1000, '\n');
+        choice = 0;
+        return;
+    }
     cin.ignore(1000, '\n');
 }
 

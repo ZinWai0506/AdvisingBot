@@ -129,7 +129,7 @@ void ai::universalCheck(int &choice, const vector<string> &dictionary, int numOf
 
     {
         for (const string& keyword : dictionary) {// Loop through each keyword again
-            if (word == allLowerCase(keyword)) {  // Compare single word with keyword (case-insensitive)
+            if (allLowerCase(word) == allLowerCase(keyword)) {  // Compare single word with keyword (case-insensitive)
                 choice = numOfChoice;
                 return;
             }

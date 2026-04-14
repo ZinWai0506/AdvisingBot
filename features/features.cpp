@@ -265,7 +265,7 @@ void Finaid::tpsOfFinaid(){   //Types of financial aid from 1. FinaidMenu()
         finScholarships();
         break;
         case 4:
-        //in progress
+        FinaidMenu();
         break;
         case 5:
         break;
@@ -324,6 +324,7 @@ void locationInf::LocationMenu(){        //Outputs Location options
     cout<<"3.Main campus"<<endl;
     cout<<"4.Return to main menu"<<endl;
     getUserInput(input);
+    assistant.usInput = input;
     assistant.universalCheck(choice, vector<string>{"1","fiterman"}, 1);
     if (choice == 0) assistant.universalCheck(choice, vector<string>{"2","murray"}, 2);
     if (choice == 0) assistant.universalCheck(choice, vector<string>{"3","main","campus"}, 3);

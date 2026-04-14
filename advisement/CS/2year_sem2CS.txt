@@ -1,0 +1,5 @@
+14
+ENG 201 Introduction to Literature
+CSC 111 Introduction to Programming
+MAT 301 Analytic Geometry and Calculus
+SPE 100 Fundamentals of Public Speaking

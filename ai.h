@@ -21,7 +21,7 @@ class ai{
     vector <string> advMajors = {"CNT","Major","Computer Network Technology"};//major options
     vector <string> advGrad = {"Graduate","Graduation","Grad"}; //year plan menu
     vector <string> clbDictionary = {"Club","Clubs","Organizations","Activities","Extracurricular","Join"}; //main club menu
-    vector <string> clbHrs = {"Hours and dates","Hours","Dates"}; //club hours and dates
+    vector <string> clbHrs = {"1","Hours and dates","Hours","Dates"}; //club hours and dates
     vector <string> locDict = {"Fiterman","Campus","Location","Murray","Address","Building","Directions","Where"};
     vector <string> finDict = {"Finaid","Financial","Aid","Money","Cost","FAFSA","TAP","Tuition","Scholarship","Grant","Loan","Payment"};
     vector <string> trnDict = {"Transfer","Transferring","Bachelor","University","Four-year"}; //transfer menu
@@ -33,6 +33,7 @@ class ai{
     vector<string> advMajorCNT = {"1", "cnt", "computer network technology"};
     vector<string> advMajorGIS = {"2", "gis", "geographic information science"};
     vector<string> advMajorCIS = {"3", "cis", "computer information systems"};
+    vector<string> advMajorCS = {"4", "comp sci", "computer science"};
 
     vector<string> advPlan2Year = {"1", "2 year", "2 years", "2 year plan", "two year", "two year plan"};
     vector<string> advPlan3Year = {"2", "3 year", "3 years", "3 year plan", "three year", "three year plan"};

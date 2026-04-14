@@ -1,0 +1,7 @@
+Following a 3 year plan for CNT, you should take 12 credits for your third semester.
+For your 3rd semester as a CNT student you should plan to take:
+- BUS 104 Introduction to Business
+- CIS 255 Computer Software
+- CIS 345 Telecommunication Network I
+- Program Elective - GIS 101 Digital Earth / GIS 201 Introduction to Geographic Methods / CIS 359 Information Assurance / CIS 362 Cloud Computing / CIS 364 Mobile Device Programming / CIS 459 Ethical Hacking and System Defense / CIS 490 Introduction to Data Science
+----------------------------------------

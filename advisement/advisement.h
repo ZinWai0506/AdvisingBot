@@ -11,6 +11,8 @@ public:
     void degreeWorksCIS2years();
     void degreeWorksGIS2years();
     void degreeWorksGIS3years();
+    void degreeWorksCS2Years();
+    void degreeWorksCS3Years();
     
 
 };

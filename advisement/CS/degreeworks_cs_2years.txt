@@ -1,0 +1,31 @@
+Computer Science - 63 Credits
+---
+2 Year Plan / 4 Semesters
+---
+____Semester[1] (16 credits)____
+MAT 206.5 Intermediate Algebra and Precalculus
+ENG 101 English Composition
+CSC 101 Principles in Information Technology and Computation
+XXX xxx Individual and Society
+XXX xxx U.S. Experience in Its Diversity
+---
+____Semester[2] (14 credits)____
+ENG 201 Introduction to Literature
+CSC 111 Introduction to Programming
+MAT 301 Analytic Geometry and Calculus
+SPE 100 Fundamentals of Public Speaking
+---
+____Semester[3] (18 credits)____
+PHY 215 University Physics
+MAT 302 Analytic Geometry and Calculus II
+CSC 211 Advanced Programming Techniques
+CSC 231 Discrete Structures and Applications to Computer Science
+XXX xxx Program Elective
+---
+____Semester[4] (15 credits)____
+CSC 215 Fundamentals of Computer Systems
+CSC 331 Data Structures
+CSC 350 Software Development
+XXX xxx Program Elective
+XXX xxx World Cultures and Global Issues
+---

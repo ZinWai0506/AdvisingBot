@@ -34,14 +34,16 @@ int main () {
 
     //loops runs untill currentlyRunning is set to flase
     while (currentlyRunning) {
-        choice =0; //resets choice every loop, so if user input is not vilid, it will not run any of the cases and will ask for input again 
+        choice =0; //resets choice every loop, so if user input is not vilid, it will not run any of the cases and will ask for input again
         strChoice = "";
         clearScreen();
 
         bmccLogo();
         printHeader("BMCC ADVISOR BOT - MAIN MENU");
         printMainMenu();
-        
+
+        if (cin.eof() || cin.fail()) break;
+
         getUserInput(strChoice);
 
         if (strChoice == "1" || strChoice == "2" || strChoice == "3" || strChoice == "4" || strChoice == "5" || strChoice == "6") {
@@ -118,8 +120,8 @@ int main () {
                 clearScreen();
                 bmccLogo();
                 printHeader("THANK YOU FOR USING BMCC ADVISOR BOT");
-                cout << "Best of luck wth your studies!" << endl;
-                cout << "Please visit bmcc.cuny.edu for more infoormation." << endl;
+                cout << "Best of luck with your studies!" << endl;
+                cout << "Please visit bmcc.cuny.edu for more information." << endl;
                 cout << endl;
                 currentlyRunning = false;
                 break;

@@ -1,0 +1,5 @@
+13
+PHY 215 University Physics I
+CSC 331 Data Structures
+CSC 350 Software Development
+SPE 100 Fundamentals of Public Speaking
