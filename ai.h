@@ -33,7 +33,7 @@ class ai{
     vector<string> advMajorCNT = {"1", "cnt", "computer network technology"};
     vector<string> advMajorGIS = {"2", "gis", "geographic information science"};
     vector<string> advMajorCIS = {"3", "cis", "computer information systems"};
-    vector<string> advMajorCS = {"4", "comp sci", "computer science"};
+    vector<string> advMajorCS = {"4", "comp sci", "computer science","cs"};
 
     vector<string> advPlan2Year = {"1", "2 year", "2 years", "2 year plan", "two year", "two year plan"};
     vector<string> advPlan3Year = {"2", "3 year", "3 years", "3 year plan", "three year", "three year plan"};
